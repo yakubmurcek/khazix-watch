@@ -1,0 +1,234 @@
+{
+ "status": "found",
+ "checkedAt": "2026-11-18T16:42+00:00",
+ "patch": "16.23",
+ "label": "26.23",
+ "stage": "full",
+ "foundAt": "2026-11-11T08:08+00:00",
+ "post": "https://x.com/RiotPhroxzon/status/2120428437378896095",
+ "image": "https://pbs.twimg.com/media/HW1DnTMagAA1Bj8.png?name=orig",
+ "sources": [
+  "https://x.com/RiotPhroxzon/status/2120428437378896095",
+  "https://gameriv.com/league-of-legends-patch-26-23-notes/"
+ ],
+ "agreement": true,
+ "crossCheck": {
+  "article": "https://gameriv.com/league-of-legends-patch-26-23-notes/",
+  "checked": 26,
+  "matched": 19
+ },
+ "buildFrom": "26.22",
+ "hits": [
+  {
+   "name": "Voltaic Cyclosword",
+   "type": "nerf",
+   "agreed": true,
+   "crossOk": true,
+   "changes": [
+    {
+     "ability": null,
+     "details": [
+      "Firmament Bonus Damage: [9% / 7%] target's current HP → [8% / 6%] target's current HP"
+     ]
+    }
+   ],
+   "kind": "item",
+   "id": "6699",
+   "share": 77.9
+  }
+ ],
+ "entries": [
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "Annie",
+   "changes": [
+    "R Tibbers HP: 1150-3500 (+50% AP) → 1275-4000 (+50% AP) (+150% Bonus HP)",
+    "R Tibbers Aura DPS: 8-16 (+4% AP) → 10-20 (+4% AP)",
+    "R Tibbers AA Damage: 30-60 (+10% AP) → 30/50/70 (+10% AP)"
+   ],
+   "agreed": true,
+   "checked": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "Azir",
+   "changes": [
+    "Base AA Range: 525 → 550",
+    "W On Hit AD Ratio: 50% → 67%"
+   ],
+   "agreed": true,
+   "checked": [
+    true,
+    true
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "Bard",
+   "changes": [
+    "Q Damage: 80-240 (+80% AP) → 80-260 (+100% AP)"
+   ],
+   "agreed": true,
+   "checked": [
+    true
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "Ezreal",
+   "changes": [
+    "W Damage: 80-300 (+100% bonus AD) (+90% AP) → 80-300 (+115% bonus AD) (+100% AP)",
+    "R Champ Damage: 350-750 (+100% bonus AD) (+110% AP) → 350-850 (+110% bonus AD) (+120% AP)"
+   ],
+   "agreed": true,
+   "checked": [
+    false,
+    true
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "Galio",
+   "changes": [
+    "W/R Shield Amount: 7.5-13.5% Max HP → 8-20% Max HP"
+   ],
+   "agreed": true,
+   "checked": [
+    true
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "Gnar",
+   "changes": [
+    "Q Mini Damage: 5-165 (+125% AD) → 5-165 (+135% AD)",
+    "Q Mega Damage: 45-225 (+140% AD) → 45-225 (+150% AD)"
+   ],
+   "agreed": true,
+   "checked": [
+    true,
+    false
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "K'Sante",
+   "changes": [
+    "W Mana: 45-65 → 45",
+    "W Base Damage: 45-165 → 45-205",
+    "W All Out Chargetime Damage Increase: 10-80% → 10-75%"
+   ],
+   "agreed": true,
+   "checked": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "Mel",
+   "changes": [
+    "Q Subsequent Bolt Damage: 5-25 (+8% AP) → 6-26 (+9% AP)",
+    "Q Max Damage: 85/120/165/220/285 (+65/73/81/89/97% AP) → 90/126/172/228/294 (+70/79/88/97/106% AP)",
+    "W Shield: 50-170 (+50% AP) → 50-210 (+50% AP)",
+    "W Retaliation: 35-55 (+10% AP) → 35-75 (+10% AP)"
+   ],
+   "agreed": true,
+   "checked": [
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "Vel'Koz",
+   "changes": [
+    "R Total Damage: 450/700/925 → 450/700/950 (Bug Fix)"
+   ],
+   "agreed": true,
+   "checked": [
+    true
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION BUFFS",
+   "name": "Vi",
+   "changes": [
+    "E Damage: 10-90 (+110% AD) (+100% AP) → 10-110 (+110% AD) (+100% AP)"
+   ],
+   "agreed": true,
+   "checked": [
+    true
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION NERFS",
+   "name": "LeBlanc",
+   "changes": [
+    "Q AP Ratio: 40% → 35%"
+   ],
+   "agreed": true,
+   "checked": [
+    true
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION NERFS",
+   "name": "Master Yi",
+   "changes": [
+    "Q Damage: 20-100 (+70% AD) → 20-100 (+60% AD)",
+    "Q Max Single Target Damage: 35-175 (+122.5% AD) → 35-175 (+105% AD)"
+   ],
+   "agreed": true,
+   "checked": [
+    true,
+    false
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "CHAMPION NERFS",
+   "name": "Syndra",
+   "changes": [
+    "E Mana Cost: 50 → 60",
+    "E CD: 15 → 17/16.5/16/15.5/15"
+   ],
+   "agreed": true,
+   "checked": [
+    true,
+    true
+   ]
+  },
+  {
+   "mode": "SUMMONER'S RIFT",
+   "section": "SYSTEM NERFS",
+   "name": "Cyclosword",
+   "changes": [
+    "Firmament Bonus Damage: [9% / 7%] target's current HP → [8% / 6%] target's current HP"
+   ],
+   "agreed": true,
+   "checked": [
+    true
+   ]
+  }
+ ]
+}

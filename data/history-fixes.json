@@ -1,0 +1,243 @@
+{
+ "_why": "Hand-checked corrections to riftpatchnotes' Kha'Zix history, each against the LoL Wiki patch history (https://wiki.leagueoflegends.com/en-us/Kha'Zix/Patch_history), 2026-11-30. fetch.py applies them after parsing; old patches never change, so this list only grows when a new mislabel is found.",
+ "type": {
+  "10.24": [
+   "cosmetic",
+   "visual update only (VFX, indicators), labeled nerf by the source"
+  ],
+  "13.7": [
+   "mixed",
+   "Q and W nerfs, R recast 10 -> 12 s buff"
+  ],
+  "12.10": [
+   "mixed",
+   "health and resist growth buffs, W heal cut"
+  ],
+  "4.3": [
+   "mixed",
+   "Q/E damage nerfs, R gains no unit collision and +1 s evolved stealth"
+  ],
+  "4.5": [
+   "mixed",
+   "base armor 15 -> 19 buff, evolved R loses turret damage reduction"
+  ],
+  "4.9": [
+   "mixed",
+   "big Q damage nerfs, W and evolved W buffs"
+  ],
+  "8.3": [
+   "cosmetic",
+   "health regen 7.51 -> 7.5 is rounding, not a nerf"
+  ],
+  "11.1": [
+   "cosmetic",
+   "magic resist 32.1 -> 32 is rounding"
+  ],
+  "8.11": [
+   "mixed",
+   "R cooldown down, invisibility 1.5 -> 1.25 s, evolved R reworked"
+  ],
+  "8.6": [
+   "mixed",
+   "Q base damage 65 -> 50 nerf; Q ratio and isolation up, W loses +20% monster damage"
+  ],
+  "8.2": [
+   "mixed",
+   "passive ratio 40 -> 20% nerf, Q ratio 110 -> 120% buff"
+  ],
+  "7.13": [
+   "mixed",
+   "Q damage and ratio down, isolation 50 -> 65% up, longer stealth"
+  ],
+  "4.7": [
+   "mixed",
+   "isolation radius 350 -> 500 and R recast window buffs, turrets count as allies and 2 s between R casts nerfs"
+  ],
+  "3.8": [
+   "mixed",
+   "mostly buffs (W slow added, mana cost down, ratio up), W no longer castable during Leap"
+  ],
+  "3.13": [
+   "buff",
+   "evolved W slow 20 -> 30%"
+  ]
+ },
+ "lines": {
+  "4.5": [
+   {
+    "name": "Stats",
+    "ids": [
+     "GEN"
+    ],
+    "lines": [
+     "Base armor increased to 19 from 15."
+    ]
+   }
+  ],
+  "13.17": [
+   {
+    "name": "Taste Their Fear",
+    "ids": [
+     "Q"
+    ],
+    "lines": [
+     "Isolated bonus AD ratio reduced to 231% bonus AD from 241.5%."
+    ]
+   }
+  ],
+  "7.22": [
+   {
+    "name": "Stats",
+    "ids": [
+     "GEN"
+    ],
+    "lines": [
+     "Base attack damage increased to 63 from 55.21.",
+     "Base armor increased to 36 from 27."
+    ]
+   }
+  ],
+  "26.5": [
+   {
+    "name": "Taste Their Fear",
+    "ids": [
+     "Q"
+    ],
+    "lines": [
+     "Isolated bonus AD ratio reduced to 220.5% bonus AD from 231%."
+    ]
+   }
+  ]
+ },
+ "add": [
+  {
+   "patch": "9.22",
+   "label": "9.22",
+   "date": "2019-11-06",
+   "type": "nerf",
+   "note": null,
+   "abilities": [
+    {
+     "name": "Unseen Threat",
+     "ids": [
+      "P"
+     ],
+     "lines": [
+      "Base damage reduced to 14 to 116 (based on level) from 14 to 150 (based on level)."
+     ]
+    }
+   ],
+   "unlisted": true
+  },
+  {
+   "patch": "6.22",
+   "label": "6.22",
+   "date": "2016-11-10",
+   "type": "mixed",
+   "note": null,
+   "abilities": [
+    {
+     "name": "Unseen Threat",
+     "ids": [
+      "P"
+     ],
+     "lines": [
+      "Bonus damage changed to 10 to 146 (based on level) (+40% bonus AD) from 15 to 190 (based on level) (+50% AP).",
+      "Isolation moved here from Taste Their Fear."
+     ]
+    },
+    {
+     "name": "Taste Their Fear",
+     "ids": [
+      "Q"
+     ],
+     "lines": [
+      "Cooldown increased to 4 seconds from 3.",
+      "Bonus AD ratio increased to 140% bonus AD from 120% bonus AD.",
+      "Isolation bonus increased to 50% from 30%."
+     ]
+    },
+    {
+     "name": "Evolved Reaper Claws",
+     "ids": [
+      "Q"
+     ],
+     "lines": [
+      "Renamed from Evolved Enlarged Claws.",
+      "Removed: extra damage against isolated targets.",
+      "New: refunds 60% of Taste Their Fear's cooldown on isolated targets."
+     ]
+    },
+    {
+     "name": "Void Spike",
+     "ids": [
+      "W"
+     ],
+     "lines": [
+      "Removed: 20% slow on enemies hit."
+     ]
+    },
+    {
+     "name": "Evolved Spike Racks",
+     "ids": [
+      "W"
+     ],
+     "lines": [
+      "Evolved slow reduced to 40% from 50%.",
+      "New: isolated targets are slowed by 80% instead."
+     ]
+    },
+    {
+     "name": "Void Assault",
+     "ids": [
+      "R"
+     ],
+     "lines": [
+      "Stealth became invisibility.",
+      "Stealth duration increased to 1.25 seconds from 1."
+     ]
+    },
+    {
+     "name": "Evolved Adaptive Cloaking",
+     "ids": [
+      "R"
+     ],
+     "lines": [
+      "Renamed from Evolved Active Camouflage.",
+      "Removed: longer invisibility and extra charges.",
+      "New: in brush out of combat he gains Void Assault for 2.5 seconds, lingering 1.5 seconds after leaving (10 second cooldown per brush)."
+     ]
+    }
+   ]
+  },
+  {
+   "patch": "1.0.0.152",
+   "label": "1.0.0.152",
+   "date": "2012-12-04",
+   "type": "buff",
+   "note": null,
+   "abilities": [
+    {
+     "name": "Stats",
+     "ids": [
+      "GEN"
+     ],
+     "lines": [
+      "Movement speed increased to 350 from 325."
+     ]
+    }
+   ]
+  }
+ ],
+ "replace": {
+  "6.1": {
+   "Unseen Threat": [
+    "Attack frame on empowered attacks reduced."
+   ],
+   "Leap": [
+    "Range increased to 700 from 600.",
+    "Evolved Wings range unchanged."
+   ]
+  }
+ }
+}

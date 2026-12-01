@@ -1,0 +1,14 @@
+{
+  "name": "khazix-watch",
+  "private": true,
+  "description": "Dev tooling only: the site itself has no build step and no runtime dependencies.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "sh scripts/check.sh",
+    "smoke": "node tests/smoke.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.4",
+    "playwright-core": "1.56.1"
+  }
+}

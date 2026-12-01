@@ -1,0 +1,324 @@
+{
+ "generated": "2026-12-01",
+ "stamp": "Patches 26.21–26.23 · jungle, per rank · Lolalytics",
+ "source": "docs/research/climb-levers-2026-12-01.json",
+ "ranks": {
+  "Iron-Silver": {
+   "games": 362817,
+   "ban": {
+    "name": "Malzahar",
+    "img": "Malzahar",
+    "lane": "mid",
+    "perGame": 0.13,
+    "ci": [
+     0.1,
+     0.16
+    ],
+    "meet": 3.4,
+    "vs": -4.0,
+    "othersVs": -2.52,
+    "grade": "kha-leaning",
+    "next": [
+     {
+      "name": "Cho'Gath",
+      "img": "Chogath",
+      "perGame": 0.12
+     },
+     {
+      "name": "Naafiri",
+      "img": "Naafiri",
+      "perGame": 0.09
+     }
+    ]
+   },
+   "skills": {
+    "order": "QWE",
+    "default": "QWE",
+    "edge": null
+   },
+   "watch": {
+    "side": "ally",
+    "what": "Ally Zed or Yasuo mid",
+    "champs": [
+     {
+      "name": "Zed",
+      "img": "Zed"
+     },
+     {
+      "name": "Yasuo",
+      "img": "Yasuo"
+     }
+    ],
+    "effect": -0.8,
+    "ci": [
+     -1.34,
+     -0.25
+    ],
+    "share": 9.9,
+    "others": null,
+    "grade": "unchecked",
+    "checked": false
+   }
+  },
+  "Gold-Plat": {
+   "games": 640850,
+   "ban": {
+    "name": "Naafiri",
+    "img": "Naafiri",
+    "lane": "jungle",
+    "perGame": 0.15,
+    "ci": [
+     0.13,
+     0.17
+    ],
+    "meet": 2.4,
+    "vs": -6.2,
+    "othersVs": -0.77,
+    "grade": "kha-leaning",
+    "next": [
+     {
+      "name": "Kai'Sa",
+      "img": "Kaisa",
+      "perGame": 0.14
+     },
+     {
+      "name": "Cho'Gath",
+      "img": "Chogath",
+      "perGame": 0.13
+     }
+    ]
+   },
+   "skills": {
+    "order": "QEW",
+    "default": "QWE",
+    "edge": 0.6,
+    "ci": [
+     0.23,
+     0.97
+    ],
+    "othersLeaving": -2.45,
+    "grade": "kha-leaning",
+    "winMore": true
+   },
+   "watch": {
+    "side": "enemy",
+    "what": "Enemy Yuumi",
+    "champs": [
+     {
+      "name": "Yuumi",
+      "img": "Yuumi"
+     }
+    ],
+    "effect": -3.81,
+    "ci": [
+     -5.4,
+     -2.2
+    ],
+    "share": 2.2,
+    "others": 0.54,
+    "grade": "kha-specific",
+    "checked": true
+   }
+  },
+  "Emerald": {
+   "games": 276736,
+   "ban": {
+    "name": "Kai'Sa",
+    "img": "Kaisa",
+    "lane": "bot",
+    "perGame": 0.21,
+    "ci": [
+     0.15,
+     0.27
+    ],
+    "meet": 10.9,
+    "vs": -2.0,
+    "othersVs": -0.09,
+    "grade": "kha-leaning",
+    "next": [
+     {
+      "name": "Naafiri",
+      "img": "Naafiri",
+      "perGame": 0.13
+     },
+     {
+      "name": "Yuumi",
+      "img": "Yuumi",
+      "perGame": 0.1
+     }
+    ]
+   },
+   "skills": {
+    "order": "QEW",
+    "default": "QWE",
+    "edge": 1.45,
+    "ci": [
+     0.9,
+     1.99
+    ],
+    "othersLeaving": -2.31,
+    "grade": "kha-leaning",
+    "winMore": true
+   },
+   "watch": {
+    "side": "ally",
+    "what": "Ally Zed or Yasuo mid",
+    "champs": [
+     {
+      "name": "Zed",
+      "img": "Zed"
+     },
+     {
+      "name": "Yasuo",
+      "img": "Yasuo"
+     }
+    ],
+    "effect": -1.78,
+    "ci": [
+     -2.53,
+     -1.04
+    ],
+    "share": 6.7,
+    "others": null,
+    "grade": "unchecked",
+    "checked": false
+   }
+  },
+  "Diamond": {
+   "games": 136477,
+   "ban": {
+    "name": "Thresh",
+    "img": "Thresh",
+    "lane": "support",
+    "perGame": 0.26,
+    "ci": [
+     0.19,
+     0.33
+    ],
+    "meet": 6.9,
+    "vs": -4.0,
+    "othersVs": -2.02,
+    "grade": "kha-leaning",
+    "next": [
+     {
+      "name": "Kai'Sa",
+      "img": "Kaisa",
+      "perGame": 0.17
+     },
+     {
+      "name": "Nautilus",
+      "img": "Nautilus",
+      "perGame": 0.11
+     }
+    ]
+   },
+   "skills": {
+    "order": "QEW",
+    "default": "QWE",
+    "edge": 1.28,
+    "ci": [
+     0.55,
+     2.0
+    ],
+    "othersLeaving": -2.54,
+    "grade": "kha-leaning",
+    "winMore": true
+   },
+   "watch": {
+    "side": "ally",
+    "what": "Ally Nautilus (support)",
+    "champs": [
+     {
+      "name": "Nautilus",
+      "img": "Nautilus"
+     }
+    ],
+    "effect": -2.21,
+    "ci": [
+     -3.37,
+     -1.05
+    ],
+    "share": 5.5,
+    "others": null,
+    "grade": "unchecked",
+    "checked": false
+   }
+  },
+  "Master+": {
+   "games": 102406,
+   "ban": {
+    "name": "Nautilus",
+    "img": "Nautilus",
+    "lane": "support",
+    "perGame": 0.15,
+    "ci": [
+     0.07,
+     0.22
+    ],
+    "meet": 6.0,
+    "vs": -2.6,
+    "othersVs": 0.89,
+    "grade": "kha-leaning",
+    "next": [
+     {
+      "name": "Twisted Fate",
+      "img": "TwistedFate",
+      "perGame": 0.13
+     },
+     {
+      "name": "Rengar",
+      "img": "Rengar",
+      "perGame": 0.12
+     }
+    ]
+   },
+   "skills": {
+    "order": "QEW",
+    "default": "QWE",
+    "edge": 1.15,
+    "ci": [
+     0.43,
+     1.88
+    ],
+    "othersLeaving": -1.51,
+    "grade": "kha-leaning",
+    "winMore": true
+   },
+   "watch": {
+    "side": "enemy",
+    "what": "Enemy engage support",
+    "champs": [
+     {
+      "name": "Alistar",
+      "img": "Alistar"
+     },
+     {
+      "name": "Leona",
+      "img": "Leona"
+     },
+     {
+      "name": "Nautilus",
+      "img": "Nautilus"
+     },
+     {
+      "name": "Rell",
+      "img": "Rell"
+     },
+     {
+      "name": "Rakan",
+      "img": "Rakan"
+     }
+    ],
+    "effect": -3.64,
+    "ci": [
+     -4.42,
+     -2.86
+    ],
+    "share": 19.1,
+    "others": -2.08,
+    "grade": "kha-leaning",
+    "checked": true
+   }
+  }
+ }
+}

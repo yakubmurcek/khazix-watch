@@ -1,0 +1,648 @@
+{
+ "v": 4,
+ "patch": "16.23",
+ "games": 153163,
+ "early": false,
+ "date": "2026-12-01",
+ "nerf": {
+  "groups": [
+   {
+    "group": "low",
+    "name": "Iron to Gold",
+    "wr": 46.96,
+    "line": 54.0,
+    "gap": -7.04,
+    "br": 1.6,
+    "games": 208502
+   },
+   {
+    "group": "high",
+    "name": "Platinum to Diamond 3",
+    "wr": 48.71,
+    "line": 53.38,
+    "gap": -4.67,
+    "br": 2.8,
+    "games": 194080
+   },
+   {
+    "group": "elite",
+    "name": "Diamond 2 and up",
+    "wr": 49.81,
+    "line": 54.0,
+    "gap": -4.19,
+    "br": 4.3,
+    "games": 59476
+   }
+  ],
+  "nearest": "Diamond 2 and up",
+  "gap": -4.19,
+  "odds": 3,
+  "oddsRange": [
+   2,
+   5
+  ],
+  "oddsOf": [
+   9,
+   315
+  ],
+  "oddsChamps": 62,
+  "oddsNerfed": 5,
+  "banRule": false,
+  "bin": [
+   -99,
+   -4
+  ],
+  "base": 5.3,
+  "baseOf": [
+   82,
+   1557
+  ],
+  "buff": [
+   {
+    "name": "Iron to Diamond 3",
+    "what": "win rate",
+    "value": 47.95,
+    "line": 48.5,
+    "under": true
+   },
+   {
+    "name": "Diamond 2 and up",
+    "what": "picked or banned",
+    "value": 10.5,
+    "line": 7.5,
+    "under": false
+   }
+  ],
+  "buffAll": false,
+  "buffOdds": null,
+  "buffOf": [
+   28,
+   161
+  ],
+  "source": "https://www.leagueoflegends.com/en-us/news/dev/dev-balance-framework-update/",
+  "patch": "16.23",
+  "date": "2026-12-01"
+ },
+ "sites": {
+  "rows": [
+   {
+    "site": "Lolalytics",
+    "filter": "Emerald+, ranked solo/duo, jungle",
+    "wr": 51.06,
+    "tier": "B+",
+    "avg": 51.68,
+    "fair": 49.38,
+    "games": 153163,
+    "live": true,
+    "url": "https://lolalytics.com/lol/khazix/build/?lane=jungle&tier=emerald_plus"
+   },
+   {
+    "site": "Lolalytics",
+    "filter": "Platinum+, ranked solo/duo, jungle",
+    "wr": 50.32,
+    "tier": "B",
+    "avg": 51.17,
+    "fair": 49.15,
+    "games": 253828,
+    "live": true,
+    "url": "https://lolalytics.com/lol/khazix/build/?lane=jungle&tier=platinum_plus"
+   },
+   {
+    "site": "Lolalytics",
+    "filter": "All ranks, ranked solo/duo, jungle",
+    "wr": 48.4,
+    "tier": "B-",
+    "avg": 50.0,
+    "fair": 48.4,
+    "games": 462563,
+    "live": true,
+    "url": "https://lolalytics.com/lol/khazix/build/?lane=jungle&tier=all"
+   },
+   {
+    "site": "op.gg",
+    "filter": "Emerald+, ranked solo/duo, jungle",
+    "wr": 49.41,
+    "tier": "Tier 3",
+    "avg": null,
+    "fair": null,
+    "games": 141619,
+    "ci": 0.3,
+    "live": true,
+    "url": "https://op.gg/lol/champions/khazix/build/jungle"
+   },
+   {
+    "site": "League of Graphs",
+    "filter": "Platinum+, ranked and normal games, last 2 days",
+    "wr": 48.9,
+    "tier": "E tier",
+    "fair": null,
+    "games": 65496,
+    "read": "2026-12-01",
+    "patch": "16.23",
+    "url": "https://www.leagueofgraphs.com/champions/stats/khazix/jungle",
+    "live": false
+   },
+   {
+    "site": "lolstats.gg",
+    "filter": "Platinum+",
+    "wr": 49.3,
+    "tier": null,
+    "fair": null,
+    "games": null,
+    "read": "2026-12-01",
+    "patch": "16.23",
+    "url": "https://lolstats.gg/en/champions/khazix/build",
+    "live": false
+   }
+  ],
+  "fairLow": 48.4,
+  "fairHigh": 49.38,
+  "patch": "16.23",
+  "date": "2026-12-01"
+ },
+ "ranks": {
+  "rows": [
+   {
+    "rank": "Iron",
+    "wr": 37.86,
+    "avg": 42.98,
+    "vs": -5.12,
+    "games": 10683,
+    "se": 0.47
+   },
+   {
+    "rank": "Bronze",
+    "wr": 44.59,
+    "avg": 48.49,
+    "vs": -3.9,
+    "games": 37879,
+    "se": 0.26
+   },
+   {
+    "rank": "Silver",
+    "wr": 46.43,
+    "avg": 49.21,
+    "vs": -2.78,
+    "games": 65819,
+    "se": 0.19
+   },
+   {
+    "rank": "Gold",
+    "wr": 47.38,
+    "avg": 49.94,
+    "vs": -2.56,
+    "games": 93516,
+    "se": 0.16
+   },
+   {
+    "rank": "Platinum",
+    "wr": 49.18,
+    "avg": 50.51,
+    "vs": -1.33,
+    "games": 100520,
+    "se": 0.16
+   },
+   {
+    "rank": "Emerald",
+    "wr": 50.21,
+    "avg": 51.21,
+    "vs": -1.0,
+    "games": 82580,
+    "se": 0.17
+   },
+   {
+    "rank": "Diamond",
+    "wr": 51.96,
+    "avg": 52.22,
+    "vs": -0.26,
+    "games": 40434,
+    "se": 0.25
+   },
+   {
+    "rank": "Master+",
+    "wr": 52.2,
+    "avg": 52.36,
+    "vs": -0.16,
+    "games": 30294,
+    "se": 0.29
+   }
+  ],
+  "patch": "16.23",
+  "date": "2026-12-01"
+ },
+ "counters": {
+  "base": 51.07,
+  "spread": 1.1,
+  "noise": 1.62,
+  "used": 66,
+  "hardest": [
+   {
+    "id": 107,
+    "name": "Rengar",
+    "img": "Rengar",
+    "raw": 48.64,
+    "wr": 48.9,
+    "rawEffect": -4.5,
+    "effect": -3.1,
+    "sd": 0.61,
+    "clear": true,
+    "games": 4560,
+    "meet": 2.86,
+    "banValue": 0.061,
+    "banClear": true
+   },
+   {
+    "id": 950,
+    "name": "Naafiri",
+    "img": "Naafiri",
+    "raw": 46.88,
+    "wr": 47.3,
+    "rawEffect": -3.72,
+    "effect": -2.65,
+    "sd": 0.59,
+    "clear": true,
+    "games": 5145,
+    "meet": 3.23,
+    "banValue": 0.121,
+    "banClear": true
+   },
+   {
+    "id": 120,
+    "name": "Hecarim",
+    "img": "Hecarim",
+    "raw": 49.12,
+    "wr": 49.4,
+    "rawEffect": -2.22,
+    "effect": -1.51,
+    "sd": 0.62,
+    "clear": true,
+    "games": 4359,
+    "meet": 2.73,
+    "banValue": 0.047,
+    "banClear": true
+   }
+  ],
+  "easiest": [
+   {
+    "id": 517,
+    "name": "Sylas",
+    "img": "Sylas",
+    "raw": 53.86,
+    "wr": 53.5,
+    "rawEffect": 2.28,
+    "effect": 1.52,
+    "sd": 0.64,
+    "clear": true,
+    "games": 4096,
+    "meet": 2.57,
+    "banValue": -0.063,
+    "banClear": false
+   },
+   {
+    "id": 141,
+    "name": "Kayn",
+    "img": "Kayn",
+    "raw": 52.51,
+    "wr": 52.4,
+    "rawEffect": 1.78,
+    "effect": 1.3,
+    "sd": 0.57,
+    "clear": true,
+    "games": 5559,
+    "meet": 3.49,
+    "banValue": -0.045,
+    "banClear": false
+   }
+  ],
+  "flukes": [
+   {
+    "id": 81,
+    "name": "Ezreal",
+    "img": "Ezreal",
+    "raw": 69.09,
+    "wr": 52.6,
+    "rawEffect": 3.63,
+    "effect": 0.09,
+    "sd": 1.09,
+    "clear": false,
+    "games": 55,
+    "meet": 0.03,
+    "banValue": -0.0,
+    "banClear": false
+   },
+   {
+    "id": 75,
+    "name": "Nasus",
+    "img": "Nasus",
+    "raw": 69.62,
+    "wr": 53.2,
+    "rawEffect": 14.04,
+    "effect": 0.52,
+    "sd": 1.08,
+    "clear": false,
+    "games": 79,
+    "meet": 0.05,
+    "banValue": -0.001,
+    "banClear": false
+   },
+   {
+    "id": 29,
+    "name": "Twitch",
+    "img": "Twitch",
+    "raw": 68.85,
+    "wr": 54.1,
+    "rawEffect": 10.73,
+    "effect": 0.6,
+    "sd": 1.07,
+    "clear": false,
+    "games": 122,
+    "meet": 0.08,
+    "banValue": -0.002,
+    "banClear": false
+   }
+  ],
+  "bans": [
+   {
+    "id": 950,
+    "name": "Naafiri",
+    "img": "Naafiri",
+    "raw": 46.88,
+    "wr": 47.3,
+    "rawEffect": -3.72,
+    "effect": -2.65,
+    "sd": 0.59,
+    "clear": true,
+    "games": 5145,
+    "meet": 3.23,
+    "banValue": 0.121,
+    "banClear": true
+   },
+   {
+    "id": 107,
+    "name": "Rengar",
+    "img": "Rengar",
+    "raw": 48.64,
+    "wr": 48.9,
+    "rawEffect": -4.5,
+    "effect": -3.1,
+    "sd": 0.61,
+    "clear": true,
+    "games": 4560,
+    "meet": 2.86,
+    "banValue": 0.061,
+    "banClear": true
+   },
+   {
+    "id": 31,
+    "name": "Cho'Gath",
+    "img": "Chogath",
+    "raw": 48.42,
+    "wr": 48.8,
+    "rawEffect": -0.64,
+    "effect": -0.41,
+    "sd": 0.65,
+    "clear": false,
+    "games": 3777,
+    "meet": 2.37,
+    "banValue": 0.054,
+    "banClear": true
+   }
+  ],
+  "patch": "16.23",
+  "date": "2026-12-02"
+ },
+ "items": {
+  "slope": 0.44,
+  "sd": 1.6,
+  "fdr": 0.05,
+  "items": [
+   {
+    "id": 3026,
+    "name": "Guardian Angel",
+    "wr": 64.39,
+    "minute": 32,
+    "share": 11.87,
+    "games": 18920,
+    "expected": 59.3,
+    "vs": 5.1,
+    "se": 0.35,
+    "ci": 2.0,
+    "p": 0.0,
+    "reactive": false,
+    "clear": true
+   },
+   {
+    "id": 2517,
+    "name": "Endless Hunger",
+    "wr": 60.85,
+    "minute": 26,
+    "share": 2.8,
+    "games": 4472,
+    "expected": 57.5,
+    "vs": 3.3,
+    "se": 0.73,
+    "ci": 1.96,
+    "p": 0.0007,
+    "reactive": false,
+    "clear": true
+   },
+   {
+    "id": 6697,
+    "name": "Hubris",
+    "wr": 52.25,
+    "minute": 10,
+    "share": 23.28,
+    "games": 37113,
+    "expected": 50.2,
+    "vs": 2.1,
+    "se": 0.26,
+    "ci": 1.7,
+    "p": 0.0146,
+    "reactive": false,
+    "clear": true
+   },
+   {
+    "id": 3179,
+    "name": "Umbral Glaive",
+    "wr": 51.48,
+    "minute": 11,
+    "share": 73.49,
+    "games": 117168,
+    "expected": 50.5,
+    "vs": 1.0,
+    "se": 0.15,
+    "ci": 2.06,
+    "p": 0.3355,
+    "reactive": false,
+    "clear": false
+   },
+   {
+    "id": 6694,
+    "name": "Serylda's Grudge",
+    "wr": 58.13,
+    "minute": 26,
+    "share": 32.03,
+    "games": 51065,
+    "expected": 57.4,
+    "vs": 0.7,
+    "se": 0.22,
+    "ci": 1.54,
+    "p": 0.3704,
+    "reactive": false,
+    "clear": false
+   },
+   {
+    "id": 3814,
+    "name": "Edge of Night",
+    "wr": 57.06,
+    "minute": 24,
+    "share": 47.4,
+    "games": 75568,
+    "expected": 56.6,
+    "vs": 0.5,
+    "se": 0.18,
+    "ci": 1.32,
+    "p": 0.4944,
+    "reactive": false,
+    "clear": false
+   },
+   {
+    "id": 3036,
+    "name": "Lord Dominik's Regards",
+    "wr": 58.08,
+    "minute": 26,
+    "share": 10.79,
+    "games": 17201,
+    "expected": 57.5,
+    "vs": 0.5,
+    "se": 0.38,
+    "ci": 1.56,
+    "p": 0.4944,
+    "reactive": false,
+    "clear": false
+   },
+   {
+    "id": 2520,
+    "name": "Bastionbreaker",
+    "wr": 55.65,
+    "minute": 21,
+    "share": 34.3,
+    "games": 54680,
+    "expected": 55.4,
+    "vs": 0.3,
+    "se": 0.21,
+    "ci": 1.06,
+    "p": 0.5922,
+    "reactive": false,
+    "clear": false
+   },
+   {
+    "id": 6698,
+    "name": "Profane Hydra",
+    "wr": 53.12,
+    "minute": 16,
+    "share": 3.27,
+    "games": 5213,
+    "expected": 53.2,
+    "vs": -0.1,
+    "se": 0.69,
+    "ci": 1.69,
+    "p": 0.9146,
+    "reactive": false,
+    "clear": false
+   },
+   {
+    "id": 6333,
+    "name": "Death's Dance",
+    "wr": 58.09,
+    "minute": 28,
+    "share": 3.24,
+    "games": 5171,
+    "expected": 58.5,
+    "vs": -0.4,
+    "se": 0.69,
+    "ci": 2.09,
+    "p": 0.7169,
+    "reactive": false,
+    "clear": false
+   },
+   {
+    "id": 6699,
+    "name": "Voltaic Cyclosword",
+    "wr": 52.86,
+    "minute": 17,
+    "share": 76.44,
+    "games": 121877,
+    "expected": 53.9,
+    "vs": -1.0,
+    "se": 0.14,
+    "ci": 1.04,
+    "p": 0.0488,
+    "reactive": false,
+    "clear": false
+   },
+   {
+    "id": 3156,
+    "name": "Maw of Malmortius",
+    "wr": 57.28,
+    "minute": 28,
+    "share": 4.7,
+    "games": 7497,
+    "expected": 58.5,
+    "vs": -1.2,
+    "se": 0.57,
+    "ci": 1.95,
+    "p": 0.2068,
+    "reactive": true,
+    "clear": false
+   },
+   {
+    "id": 3142,
+    "name": "Youmuu's Ghostblade",
+    "wr": 51.93,
+    "minute": 17,
+    "share": 14.22,
+    "games": 22665,
+    "expected": 53.7,
+    "vs": -1.8,
+    "se": 0.33,
+    "ci": 1.12,
+    "p": 0.0014,
+    "reactive": false,
+    "clear": true
+   },
+   {
+    "id": 6695,
+    "name": "Serpent's Fang",
+    "wr": 52.47,
+    "minute": 24,
+    "share": 17.96,
+    "games": 28642,
+    "expected": 57.1,
+    "vs": -4.6,
+    "se": 0.3,
+    "ci": 1.07,
+    "p": 0.0,
+    "reactive": true,
+    "clear": true
+   },
+   {
+    "id": 3033,
+    "name": "Mortal Reminder",
+    "wr": 52.43,
+    "minute": 26,
+    "share": 2.27,
+    "games": 3622,
+    "expected": 57.7,
+    "vs": -5.2,
+    "se": 0.83,
+    "ci": 2.1,
+    "p": 0.0,
+    "reactive": true,
+    "clear": true
+   }
+  ],
+  "patch": "16.23",
+  "date": "2026-12-02"
+ }
+}

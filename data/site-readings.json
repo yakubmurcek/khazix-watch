@@ -1,0 +1,6 @@
+[
+ {"site": "League of Graphs", "filter": "Platinum+, ranked and normal games, last 2 days", "wr": 48.9, "tier": "E tier",
+  "fair": null, "games": 65496, "read": "2026-12-01", "patch": "16.23", "url": "https://www.leagueofgraphs.com/champions/stats/khazix/jungle"},
+ {"site": "lolstats.gg", "filter": "Platinum+", "wr": 49.3, "tier": null,
+  "fair": null, "games": null, "read": "2026-12-01", "patch": "16.23", "url": "https://lolstats.gg/en/champions/khazix/build"}
+]

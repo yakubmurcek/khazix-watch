@@ -1,0 +1,50 @@
+<!doctype html>
+<!-- Link preview card (Reddit, Discord, X, iMessage), 1200x630, drawn from data/khazix.json in the page's own style.
+     Render: node scripts/og-card.js <out.png>; publish.sh redraws it on every refresh, assets/og.jpg is the fallback. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>@font-face { font-family: "Chakra Petch"; font-weight: 500; src: url(../assets/fonts/chakra-petch-500.woff2); } @font-face { font-family: "Chakra Petch"; font-weight: 600; src: url(../assets/fonts/chakra-petch-600.woff2); } @font-face { font-family: "Chakra Petch"; font-weight: 700; src: url(../assets/fonts/chakra-petch-700.woff2); } @font-face { font-family: "Inter"; font-weight: 400 600; src: url(../assets/fonts/inter-latin.woff2); }</style>
+<style>
+  :root { --bg: #08070d; --ink: #f3f0fc; --void: #b18cff; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: var(--bg); color: var(--ink); font-family: Inter, sans-serif; }
+  .art { position: absolute; top: -40px; right: -60px; width: 900px; height: 560px; background: url("https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Khazix_0.jpg") 60% 25% / cover no-repeat;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 50%), linear-gradient(0deg, transparent 5%, #000 55%); -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 50%), linear-gradient(0deg, transparent 5%, #000 55%); mask-composite: intersect; opacity: .85; }
+  h1 { position: absolute; left: 64px; top: 56px; margin: 0; font: 700 92px/.9 "Chakra Petch"; letter-spacing: .01em; }
+  h1 span { display: block; color: var(--void); }
+  .card { position: absolute; left: 40px; right: 40px; bottom: 36px; height: 290px; border-radius: 22px; border: 1px solid rgba(255,255,255,.09);
+    background: rgba(16,14,26,.82); }
+  .card svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+</style>
+</head>
+<body>
+  <div class="art"></div>
+  <h1>KHA'ZIX<span>WATCH</span></h1>
+  <div class="card"><svg id="c"></svg></div>
+<script>
+const TIER = { S: "#ffb547", A: "#5cc8ff", B: "#aeb6c8", C: "#e0895a", D: "#ff5d6c" };
+const label = v => { const [a, b] = v.split("."); return `${+a + 10}.${b}`; };
+window.draw = P => {
+  const svg = document.getElementById("c"), box = svg.getBoundingClientRect(), W = box.width, H = box.height;
+  const padX = 50, top = 34, bottom = 76;
+  const lo = Math.min(...P.map(p => Math.min(p.wr, p.avgWr))) - .15, hi = Math.max(...P.map(p => Math.max(p.wr, p.avgWr))) + .15;
+  const x = i => padX + i * (W - 2 * padX) / (P.length - 1), y = v => top + (hi - v) / (hi - lo) * (H - top - bottom);
+  const line = k => P.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p[k]).toFixed(1)}`).join("");
+  const last = P.length - 1;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = `<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b18cff" stop-opacity=".35"/><stop offset="1" stop-color="#b18cff" stop-opacity="0"/></linearGradient>
+      <filter id="g"><feGaussianBlur stdDeviation="5"/></filter></defs>
+    <path d="${line("wr")}L${x(last)},${H - bottom}L${x(0)},${H - bottom}Z" fill="url(#f)"/>
+    <path d="${line("avgWr")}" fill="none" stroke="#8a83a3" stroke-width="2" stroke-dasharray="5 6"/>
+    <path d="${line("wr")}" fill="none" stroke="#b18cff" stroke-width="9" opacity=".45" filter="url(#g)"/>
+    <path d="${line("wr")}" fill="none" stroke="#b18cff" stroke-width="4" stroke-linejoin="round"/>
+    ${P.map((p, i) => `<circle cx="${x(i)}" cy="${y(p.wr)}" r="${i === last ? 9 : 5.5}" fill="#1a1528" stroke="#c9a8ff" stroke-width="3"/>`).join("")}
+    ${P.map((p, i) => { const t = p.tier || "", c = TIER[t[0]] || "#aeb6c8";
+      return `<rect x="${x(i) - 22}" y="${H - 58}" width="44" height="26" rx="7" fill="${c}22" stroke="${c}88"/>
+        <text x="${x(i)}" y="${H - 40}" fill="${c}" font-family="Chakra Petch" font-weight="700" font-size="16" text-anchor="middle">${t}</text>
+        <text x="${x(i)}" y="${H - 12}" fill="#8a83a3" font-family="Inter" font-weight="500" font-size="14" text-anchor="middle">${label(p.patch)}</text>`; }).join("")}`;
+};
+</script>
+</body>
+</html>

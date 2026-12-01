@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kha'Zix Watch: is Kha'Zix strong this patch?</title>
+<meta name="description" content="Is Kha'Zix strong this patch? Jungle tier, win rate and rank every patch, what every buff and nerf really did, and what the next patch changes.">
+<link rel="canonical" href="https://khazix-watch.pages.dev/">
+<meta name="theme-color" content="#08070d">
+<link rel="icon" href="assets/khazix.png">
+<link rel="apple-touch-icon" href="assets/khazix.png">
+<!-- Link previews (Reddit, Discord, X, iMessage). The card is static: scripts/og-card.html. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kha'Zix Watch">
+<meta property="og:url" content="https://khazix-watch.pages.dev/">
+<meta property="og:title" content="Kha'Zix Watch: is he strong this patch?">
+<meta property="og:description" content="Jungle tier, win rate and rank every patch, and what every buff and nerf really did to him.">
+<meta property="og:image" content="https://khazix-watch.pages.dev/assets/og.jpg?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kha'Zix Watch: is he strong this patch?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kha'Zix Watch: is he strong this patch?">
+<meta name="twitter:description" content="Jungle tier, win rate and rank every patch, and what every buff and nerf really did to him.">
+<meta name="twitter:image" content="https://khazix-watch.pages.dev/assets/og.jpg?v=3">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Kha'Zix Watch","url":"https://khazix-watch.pages.dev/","description":"Is Kha'Zix strong this patch? Jungle tier, win rate and rank every patch, what every buff and nerf really did, and what the next patch changes."}</script>
+<link rel="preload" href="assets/fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bgart" aria-hidden="true"><div class="art"></div><div class="neb n1"></div><div class="neb n2"></div><div class="neb n3"></div></div>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="who rise"><img src="assets/khazix.png" alt=""><div class="t" id="who"></div></div>
+      <h1 class="d rise" style="animation-delay:.05s"><span class="sh">KHA'ZIX</span></h1>
+      <div class="verdict rise" style="animation-delay:.12s" id="verdict"></div>
+      <div class="rise" style="animation-delay:.18s" id="alert"></div>
+    </div>
+    <div class="emblem rise" style="animation-delay:.2s" id="emblem"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" id="stats" data-sec="stats"></section>
+
+  <section class="card rise" style="animation-delay:.3s" data-sec="chart">
+    <div class="head">
+      <h2 class="d" id="ctitle">Win rate</h2>
+      <div class="seg" id="metric" role="group" aria-label="Chart metric">
+        <button data-m="wr" aria-pressed="true">Win</button>
+        <button data-m="rank" aria-pressed="false">Rank</button>
+        <button data-m="pr" aria-pressed="false">Pick</button>
+        <button data-m="br" aria-pressed="false">Ban</button>
+      </div>
+    </div>
+    <div class="sub lead" id="csub"></div>
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <section class="card radar rise" style="animation-delay:.36s" data-sec="radar" id="watch">
+    <div class="head"><h2 class="d">Patch watch</h2></div>
+    <div class="sub lead">What reached Kha'Zix this patch, and what's coming</div>
+    <div class="cols" id="radar"></div>
+  </section>
+
+  <section class="qgrid" data-sec="deep" id="deepcard" hidden>
+    <article class="card q rise" data-q="nerf" hidden>
+      <div class="head"><h2 class="d">Will he get nerfed?</h2></div>
+      <div class="sub lead">Riot's own balance rules, applied to this patch</div>
+      <div class="qb"></div>
+    </article>
+    <article class="card q rise" data-q="ranks" hidden>
+      <div class="head"><h2 class="d">Is he good in my rank?</h2></div>
+      <div class="sub lead">His win rate vs the average champ, per rank</div>
+      <div class="qb"></div>
+    </article>
+    <article class="card q rise" data-q="counters" hidden>
+      <div class="head"><h2 class="d">Who counters him?</h2></div>
+      <div class="sub lead">Enemy junglers, small samples evened out</div>
+      <div class="qb"></div>
+    </article>
+    <article class="card q rise" data-q="items" hidden>
+      <div class="head"><h2 class="d">Which items overperform?</h2></div>
+      <div class="sub lead">Win rate vs when the item is finished</div>
+      <div class="qb"></div>
+    </article>
+    <article class="card q rise" data-q="sites" hidden>
+      <div class="head"><h2 class="d">Why do sites disagree?</h2></div>
+      <div class="sub lead">Same patch, different numbers</div>
+      <div class="qb"></div>
+    </article>
+  </section>
+
+  <section class="card climb rise" style="animation-delay:.38s; margin-top:22px" data-sec="climb" id="climb" hidden>
+    <div class="head"><h2 class="d">Climb in your rank</h2><div class="seg rkp" id="climbRank" role="group" aria-label="Rank"></div></div>
+    <div class="sub lead">Three things linked to his win rate in your rank</div>
+    <div class="ctiles" id="ctiles"></div>
+    <div class="cstamp" id="cstamp"></div>
+  </section>
+
+  <section class="card rise" style="animation-delay:.4s; margin-top:22px" data-sec="changes">
+    <div class="head">
+      <h2 class="d">Every buff and nerf</h2>
+      <div class="seg" id="filter" role="group" aria-label="Which changes">
+        <button data-f="bn" aria-pressed="true">Buffs and nerfs</button>
+        <button data-f="all" aria-pressed="false">Everything</button>
+      </div>
+    </div>
+    <div class="sub lead" id="lsub"></div>
+    <div class="career" id="career"></div>
+    <div class="log" id="log"></div>
+    <button class="more" id="more" hidden>Show older</button>
+  </section>
+</main>
+<section class="wrap how" data-sec="how">
+  <details class="card"><summary><span class="d">How this works</span><span class="chev" aria-hidden="true">›</span></summary>
+    <div class="hg">
+      <div class="hi2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><b>Stats</b><p>Lolalytics' Emerald+ ranked jungle games, every game they track, refreshed every 6 hours.</p></div></div>
+      <div class="hi2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><div><b>What counts as hitting him</b><p>His own changes, items and runes he builds in at least 5% of his games (the patch before), and jungle changes.</p></div></div>
+      <div class="hi2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><b>Next patch</b><p>Read from Phroxzon's preview every 2 hours. The table is read twice: a change needs both reads to name it, its numbers show only when both reads agree, and each row is checked against a news article's text.</p></div></div>
+      <div class="hi2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><div><b>Stronger or weaker</b><p>His win rate vs the average champion, before and after. Only called when the move beats chance: noise for that many games plus his normal patch-to-patch drift when nothing changed for him (the grey band), a bit stricter while the patch is live. Under 20,000 games (about 2 days) it stays an early read. Likely final: where it should end, 80% range in violet.</p></div></div>
+      <div class="hi2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.6 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg></span><div><b>Tier and rank</b><p>Lolalytics' own grade: win rate together with pick rate, ban rate and how his best players do. A tier jump can come with a win rate that stays within normal patch-to-patch movement.</p></div></div>
+      <div class="hi2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></span><div><b>Change history</b><p>From Rift Patch Notes, checked against the LoL Wiki (CC BY-SA), which also fills in 3 patches and the lines the source misses. Patches with buffs and nerfs together are marked mixed; looks-only and rounding patches are left off the timeline.</p></div></div>
+      <div class="hi2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 3.5l6 6-11 11H3.5v-6z"/><path d="M12 6l6 6"/></svg></span><div><b>Item win rates</b><p>Always shown next to his overall win rate: items finished late win more, mostly because whoever finishes them is already ahead.</p></div></div>
+    </div>
+  </details>
+</section>
+<footer class="wrap" id="footer">
+  <div class="fbar">
+    <div class="brand"><img src="assets/khazix.png" alt=""><div><span class="d">Kha'Zix Watch</span>
+      <span class="sig">Built by a <b>Kha'Zix main</b> · since <b>Season 4</b></span></div></div>
+    <div class="srcs" id="srcs"></div>
+  </div>
+  <p class="legal">Visits are counted anonymously with PostHog: no cookies, nothing stored on your device.</p>
+  <p class="legal">Kha'Zix Watch isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+</footer>
+
+<script type="module" src="track.js"></script>
+<noscript><p class="wrap">Kha'Zix Watch draws its charts with JavaScript. Turn it on to see the stats.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khazix-watch.pages.dev/sitemap.xml
