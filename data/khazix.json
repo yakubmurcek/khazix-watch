@@ -2,7 +2,7 @@
  "champion": "Kha'Zix",
  "lane": "jungle",
  "elo": "Emerald+",
- "updated": "2026-12-01T23:28+00:00",
+ "updated": "2026-12-10T06:23+00:00",
  "sources": {
   "stats": "https://lolalytics.com/lol/khazix/build/?lane=jungle&tier=emerald_plus",
   "changes": "https://www.riftpatchnotes.com/lol/champion/khazix",
@@ -10,212 +10,6 @@
   "wiki": "https://wiki.leagueoflegends.com/en-us/Kha%27Zix/Patch_history"
  },
  "patches": [
-  {
-   "patch": "16.13",
-   "wr": 51.53,
-   "pr": 5.52,
-   "br": 2.93,
-   "games": 225373,
-   "rank": 33,
-   "of": 77,
-   "tier": "B+",
-   "avgWr": 51.83,
-   "elo": "Emerald+",
-   "build": {
-    "items": {
-     "3179": 73.59,
-     "6699": 71.62,
-     "3814": 52.25,
-     "6694": 45.02,
-     "6697": 25.84,
-     "3142": 22.68,
-     "6695": 19.88,
-     "2520": 15.42,
-     "3026": 13.13,
-     "6698": 5.58,
-     "3156": 4.95,
-     "6333": 3.7,
-     "2517": 2.72,
-     "3033": 2.53,
-     "3036": 2.42,
-     "6696": 1.71,
-     "6676": 1.11
-    },
-    "start": {
-     "3340": 64.58,
-     "1102": 63.07,
-     "2003": 54.7,
-     "1101": 33.31,
-     "3364": 8.72,
-     "1103": 5.85
-    },
-    "boots": {
-     "3158": 57.19,
-     "3111": 12.74,
-     "3047": 11.41,
-     "1001": 9.31,
-     "3008": 3.4,
-     "3009": 3.09,
-     "2422": 1.54,
-     "9999": 1.31
-    },
-    "runes": {
-     "8010": 1.2,
-     "8014": 17.8,
-     "8017": 1.4,
-     "8105": 3.6,
-     "8106": 4.0,
-     "8112": 2,
-     "8128": 34,
-     "8135": 80.9,
-     "8137": 5.0,
-     "8140": 31.2,
-     "8143": 88,
-     "8210": 7.7,
-     "8230": 11.8,
-     "8232": 8.4,
-     "8233": 17.4,
-     "8234": 1.6,
-     "8236": 17.9,
-     "8275": 12.0,
-     "8304": 10.9,
-     "8313": 58.6,
-     "8321": 53.0,
-     "8347": 55.9,
-     "8369": 50.5,
-     "9105": 2.9,
-     "9111": 17.7
-    },
-    "itemWr": {
-     "3179": [
-      52.16,
-      165854
-     ],
-     "6699": [
-      53.76,
-      161409
-     ],
-     "3814": [
-      56.65,
-      117757
-     ],
-     "6694": [
-      57.87,
-      101471
-     ],
-     "6697": [
-      52.29,
-      58233
-     ],
-     "3142": [
-      52.73,
-      51118
-     ],
-     "6695": [
-      53.15,
-      44805
-     ],
-     "2520": [
-      58.45,
-      34755
-     ],
-     "3026": [
-      64.38,
-      29601
-     ],
-     "6698": [
-      53.41,
-      12580
-     ],
-     "3156": [
-      56.6,
-      11160
-     ],
-     "6333": [
-      58.12,
-      8331
-     ],
-     "2517": [
-      60.01,
-      6119
-     ],
-     "3033": [
-      53.35,
-      5694
-     ],
-     "3036": [
-      57.75,
-      5455
-     ],
-     "6696": [
-      60.71,
-      3848
-     ],
-     "6676": [
-      53.26,
-      2503
-     ],
-     "3340": [
-      51.61,
-      145538
-     ],
-     "1102": [
-      51.39,
-      142151
-     ],
-     "2003": [
-      51.07,
-      123285
-     ],
-     "1101": [
-      51.39,
-      75073
-     ],
-     "3364": [
-      51.34,
-      19651
-     ],
-     "1103": [
-      53.64,
-      13178
-     ],
-     "3158": [
-      51.99,
-      128888
-     ],
-     "3111": [
-      54.33,
-      28709
-     ],
-     "3047": [
-      52.67,
-      25706
-     ],
-     "1001": [
-      41.82,
-      20986
-     ],
-     "3008": [
-      57.29,
-      7665
-     ],
-     "3009": [
-      56.42,
-      6965
-     ],
-     "2422": [
-      45.75,
-      3462
-     ],
-     "9999": [
-      43.58,
-      2953
-     ]
-    }
-   },
-   "date": "2026-06-24",
-   "early": false
-  },
   {
    "patch": "16.14",
    "wr": 51.73,
@@ -2017,203 +1811,393 @@
   },
   {
    "patch": "16.23",
-   "wr": 51.08,
-   "pr": 5.71,
-   "br": 3.64,
-   "games": 159708,
-   "rank": 32,
+   "wr": 51.07,
+   "pr": 5.68,
+   "br": 3.59,
+   "games": 239081,
+   "rank": 26,
    "of": 78,
-   "tier": "B+",
-   "avgWr": 51.67,
+   "tier": "A-",
+   "avgWr": 51.68,
    "elo": "Emerald+",
    "build": {
     "items": {
-     "6699": 76.45,
-     "3179": 73.5,
-     "3814": 47.4,
-     "2520": 34.29,
-     "6694": 32.03,
-     "6697": 23.28,
-     "6695": 17.96,
-     "3142": 14.21,
-     "3026": 11.87,
-     "3036": 10.8,
-     "3156": 4.7,
-     "6698": 3.27,
+     "6699": 76.61,
+     "3179": 73.74,
+     "3814": 47.3,
+     "2520": 33.48,
+     "6694": 32.02,
+     "6697": 23.14,
+     "6695": 18.04,
+     "3142": 14.4,
+     "3026": 11.86,
+     "3036": 11.1,
+     "3156": 4.67,
      "6333": 3.24,
-     "2517": 2.81,
-     "3033": 2.27,
-     "6696": 1.02
+     "6698": 3.04,
+     "2517": 2.94,
+     "3033": 2.24
     },
     "start": {
-     "3340": 65.39,
-     "1102": 55.49,
-     "2003": 53.92,
-     "1101": 39.68,
-     "3364": 8.23,
-     "1103": 7.19
+     "3340": 65.28,
+     "1102": 55.38,
+     "2003": 53.79,
+     "1101": 39.69,
+     "3364": 8.14,
+     "1103": 7.28
     },
     "boots": {
-     "3158": 56.1,
-     "3111": 12.75,
-     "1001": 12.12,
-     "3047": 10.54,
-     "3009": 2.99,
-     "2422": 2.15,
-     "9999": 1.92,
-     "3008": 1.4
+     "3158": 56.11,
+     "3111": 12.58,
+     "1001": 12.14,
+     "3047": 10.53,
+     "3009": 3,
+     "2422": 2.19,
+     "9999": 2,
+     "3008": 1.44
     },
     "runes": {
      "8014": 15.3,
-     "8017": 2.1,
-     "8105": 3.2,
-     "8106": 5.1,
+     "8017": 2.2,
+     "8105": 3.3,
+     "8106": 5.4,
      "8112": 1.4,
-     "8128": 29,
-     "8135": 69.1,
-     "8137": 4.4,
+     "8128": 29.1,
+     "8135": 68.6,
+     "8137": 4.5,
      "8140": 26.2,
-     "8143": 77.1,
-     "8210": 11.1,
-     "8230": 23.9,
-     "8232": 17.3,
+     "8143": 76.8,
+     "8210": 11.4,
+     "8230": 24.2,
+     "8232": 17.6,
      "8233": 21.8,
      "8234": 4.2,
-     "8236": 20.3,
-     "8275": 25.1,
-     "8304": 11.6,
-     "8313": 59.1,
-     "8321": 53.3,
-     "8347": 49.9,
-     "8369": 44.3,
-     "9105": 3.4,
+     "8236": 20.5,
+     "8275": 25.6,
+     "8304": 11.5,
+     "8313": 58.8,
+     "8321": 53.2,
+     "8347": 49.7,
+     "8369": 43.9,
+     "9105": 3.3,
      "9111": 15.7
     },
     "itemWr": {
      "6699": [
-      52.87,
-      122089
+      52.86,
+      183164
      ],
      "3179": [
-      51.48,
-      117382
+      51.51,
+      176304
      ],
      "3814": [
-      57.06,
-      75700
+      57.05,
+      113094
      ],
      "2520": [
-      55.66,
-      54771
+      55.8,
+      80037
      ],
      "6694": [
-      58.13,
-      51152
+      58.17,
+      76564
      ],
      "6697": [
-      52.24,
-      37176
+      52.17,
+      55332
      ],
      "6695": [
-      52.49,
-      28690
+      52.48,
+      43140
      ],
      "3142": [
-      51.92,
-      22697
+      51.72,
+      34436
      ],
      "3026": [
-      64.38,
-      18952
+      64.19,
+      28349
      ],
      "3036": [
-      58.09,
-      17243
+      57.86,
+      26540
      ],
      "3156": [
-      57.26,
-      7510
-     ],
-     "6698": [
-      53.12,
-      5222
+      57.21,
+      11172
      ],
      "6333": [
-      58.09,
-      5180
+      57.57,
+      7737
+     ],
+     "6698": [
+      52.86,
+      7278
      ],
      "2517": [
-      60.84,
-      4482
+      60.85,
+      7035
      ],
      "3033": [
-      52.44,
-      3623
-     ],
-     "6696": [
-      59.84,
-      1626
+      51.83,
+      5346
      ],
      "3340": [
-      51.24,
-      104434
+      51.18,
+      156064
      ],
      "1102": [
-      50.92,
-      88614
+      50.89,
+      132397
      ],
      "2003": [
-      50.39,
-      86107
+      50.42,
+      128603
      ],
      "1101": [
-      51.01,
-      63367
+      51,
+      94889
      ],
      "3364": [
-      49.8,
-      13137
+      49.77,
+      19470
      ],
      "1103": [
-      52.74,
-      11485
+      52.92,
+      17416
      ],
      "3158": [
-      51.9,
-      89601
+      51.93,
+      134155
      ],
      "3111": [
-      54.09,
-      20361
+      54.41,
+      30069
      ],
      "1001": [
-      42.05,
-      19362
+      42.15,
+      29020
      ],
      "3047": [
-      52.82,
-      16838
+      52.37,
+      25167
      ],
      "3009": [
-      57.26,
-      4778
+      57.15,
+      7177
      ],
      "2422": [
-      44.28,
-      3437
+      44.62,
+      5226
      ],
      "9999": [
-      45.69,
-      3071
+      45.18,
+      4781
      ],
      "3008": [
-      60.64,
-      2233
+      59.48,
+      3443
      ]
     }
    },
    "date": "2026-11-18",
    "early": false
+  },
+  {
+   "patch": "16.24",
+   "wr": 50.77,
+   "pr": 5.52,
+   "br": 3.46,
+   "games": 10104,
+   "rank": 15,
+   "of": 78,
+   "tier": "A",
+   "avgWr": 50.69,
+   "elo": "Emerald+",
+   "build": {
+    "items": {
+     "6699": 76.84,
+     "3179": 74.47,
+     "3814": 47.8,
+     "6694": 30.87,
+     "2520": 30.79,
+     "6697": 22.69,
+     "6695": 18.88,
+     "3142": 15.24,
+     "3036": 13.57,
+     "3026": 12.19,
+     "3156": 4.3,
+     "6333": 3.56,
+     "2517": 3.24,
+     "6698": 2.63,
+     "3033": 2.16
+    },
+    "start": {
+     "3340": 65.23,
+     "1102": 55.85,
+     "2003": 54.02,
+     "1101": 39.07,
+     "3364": 8.33,
+     "1103": 7.43
+    },
+    "boots": {
+     "3158": 55.56,
+     "1001": 12.72,
+     "3111": 12.45,
+     "3047": 10.6,
+     "3009": 3.2,
+     "2422": 2.19,
+     "9999": 1.82,
+     "3008": 1.44
+    },
+    "runes": {
+     "8014": 14.9,
+     "8017": 2.0,
+     "8105": 3.4,
+     "8106": 5.4,
+     "8112": 1.5,
+     "8128": 28.9,
+     "8135": 69.2,
+     "8137": 5.1,
+     "8140": 25.8,
+     "8143": 77.8,
+     "8210": 12.2,
+     "8230": 24.3,
+     "8232": 17.2,
+     "8233": 20.9,
+     "8234": 3.4,
+     "8236": 20.1,
+     "8275": 25.4,
+     "8304": 10.9,
+     "8313": 58.7,
+     "8321": 54.5,
+     "8347": 50.4,
+     "8369": 44.1,
+     "9105": 2.8,
+     "9111": 15.2
+    },
+    "itemWr": {
+     "6699": [
+      52.34,
+      7764
+     ],
+     "3179": [
+      50.96,
+      7524
+     ],
+     "3814": [
+      55.65,
+      4830
+     ],
+     "6694": [
+      57.74,
+      3119
+     ],
+     "2520": [
+      54.68,
+      3111
+     ],
+     "6697": [
+      52.68,
+      2293
+     ],
+     "6695": [
+      51.99,
+      1908
+     ],
+     "3142": [
+      52.73,
+      1540
+     ],
+     "3036": [
+      59.23,
+      1371
+     ],
+     "3026": [
+      64.04,
+      1232
+     ],
+     "3156": [
+      59.68,
+      434
+     ],
+     "6333": [
+      59.72,
+      360
+     ],
+     "2517": [
+      58.1,
+      327
+     ],
+     "6698": [
+      51.5,
+      266
+     ],
+     "3033": [
+      51.83,
+      218
+     ],
+     "3340": [
+      50.8,
+      6591
+     ],
+     "1102": [
+      50.88,
+      5643
+     ],
+     "2003": [
+      50.18,
+      5458
+     ],
+     "1101": [
+      50.15,
+      3948
+     ],
+     "3364": [
+      48.1,
+      842
+     ],
+     "1103": [
+      52.86,
+      751
+     ],
+     "3158": [
+      51.41,
+      5614
+     ],
+     "1001": [
+      45.99,
+      1285
+     ],
+     "3111": [
+      53.42,
+      1258
+     ],
+     "3047": [
+      49.95,
+      1071
+     ],
+     "3009": [
+      59.13,
+      323
+     ],
+     "2422": [
+      45.25,
+      221
+     ],
+     "9999": [
+      39.67,
+      184
+     ],
+     "3008": [
+      55.48,
+      146
+     ]
+    }
+   },
+   "date": "2026-12-09",
+   "early": true
   }
  ],
  "changes": [
@@ -4083,11 +4067,6 @@
  ],
  "verdicts": [
   {
-   "patch": "16.13",
-   "label": "26.13",
-   "hits": []
-  },
-  {
    "patch": "16.14",
    "label": "26.14",
    "hits": [
@@ -4114,21 +4093,7 @@
      ],
      "share": 100
     }
-   ],
-   "measured": {
-    "delta": 0.24,
-    "se": 0.17,
-    "relBefore": -0.3,
-    "relAfter": -0.06,
-    "games": 141765,
-    "rankBefore": 33,
-    "rankAfter": 8,
-    "prBefore": 5.52,
-    "prAfter": 5.19,
-    "prDelta": -0.33,
-    "band": 0.54,
-    "verdict": "same"
-   }
+   ]
   },
   {
    "patch": "16.15",
@@ -4412,39 +4377,58 @@
     }
    ],
    "measured": {
-    "delta": -0.26,
-    "se": 0.17,
+    "delta": -0.28,
+    "se": 0.16,
     "relBefore": -0.33,
-    "relAfter": -0.59,
-    "games": 159708,
+    "relAfter": -0.61,
+    "games": 239081,
     "rankBefore": 22,
-    "rankAfter": 32,
+    "rankAfter": 26,
     "prBefore": 6.0,
-    "prAfter": 5.71,
-    "prDelta": -0.29,
-    "band": 0.68,
+    "prAfter": 5.68,
+    "prDelta": -0.32,
+    "band": 0.52,
+    "verdict": "same"
+   }
+  },
+  {
+   "patch": "16.24",
+   "label": "26.24",
+   "hits": [],
+   "measured": {
+    "delta": 0.69,
+    "se": 0.51,
+    "relBefore": -0.61,
+    "relAfter": 0.08,
+    "games": 10104,
+    "rankBefore": 26,
+    "rankAfter": 15,
+    "prBefore": 5.68,
+    "prAfter": 5.52,
+    "prDelta": -0.16,
+    "band": 1.4,
     "verdict": "unclear"
    }
   }
  ],
  "forecast": {
-  "patch": "16.23",
-  "label": "26.23",
+  "patch": "16.24",
+  "label": "26.24",
   "change": "none",
-  "games": 159708,
-  "gamesExpected": 239936,
-  "gapNow": -0.59,
-  "gapBefore": -0.33,
-  "gap": -0.58,
-  "lo": -0.67,
-  "hi": -0.48,
-  "delta": -0.25,
-  "deltaLo": -0.34,
-  "deltaHi": -0.15,
-  "band": 0.53
+  "games": 10104,
+  "gamesExpected": 111736,
+  "gapNow": 0.08,
+  "gapBefore": -0.61,
+  "gap": -0.36,
+  "lo": -0.71,
+  "hi": -0.01,
+  "delta": 0.25,
+  "deltaLo": -0.1,
+  "deltaHi": 0.6,
+  "band": 0.55
  },
  "ddragon": {
-  "version": "16.23.1",
+  "version": "16.24.1",
   "runeIcons": {
    "8112": "perk-images/Styles/Domination/Electrocute/Electrocute.png",
    "8128": "perk-images/Styles/Domination/DarkHarvest/DarkHarvest.png",
@@ -4538,500 +4522,6 @@
   "26.24": "2026-12-09"
  },
  "patchNotes": {
-  "26.13": {
-   "champions": [
-    {
-     "name": "Locke",
-     "slug": "locke",
-     "id": null,
-     "type": "new",
-     "summary": "",
-     "changes": [
-      {
-       "ability": "Silver Stake - Innate",
-       "details": [
-        "Innate: Locke's basic attacks deal 5 to 40 (based on level) (+ 10% AP) bonus magic damage on-hit, increased by 0 to 100% (based on target's missing health), up to 10 to 80 (based on level) (+ 20% AP)."
-       ]
-      },
-      {
-       "ability": "Ritual Nails - Q",
-       "details": [
-        "Active: Locke hurls a nail in the target direction that deals 50/60/70/80/90 (+ 20% AP) magic damage to enemies hit, slows them by 25% for 1 second, and applies a stack of Soul Nails for 4 seconds, refreshing on subsequent applications and stacking up to 3 times. Against targets with at least 2 Soul Nails stacks, the slow is increased to 60% and lasts for 2 seconds. Ritual Nails can be recast twice more within 5 seconds of the activation at no additional cost, with a 0.5-second static cooldown between casts.",
-        "Recast: Locke mimics the first cast's effects. For each recast not used when Ritual Nails ends, 20 to 35% (based on level) of the ability's cooldown and mana cost is refunded, up to a 40 to 70% (based on level) refund for two remaining recasts.",
-        "Locke's next damaging basic attack or Ashen Pursuit against an enemy with Soul Nails stacks consumes them all to deal 20/30/40/50/60 (+ 25/27.5/30/32.5/35% AP) bonus magic damage for each stack. This damage is increased by 20% and 40% for two and three Soul Nails stacks respectively.",
-        "Cost: 70 mana.",
-        "Cooldown: 10/9/8/7/6 seconds.",
-        "Cast Time: 0.25 seconds, Target Range: 950, Width: 100."
-       ]
-      },
-      {
-       "ability": "Soul Ignition - W",
-       "details": [
-        "Active: Locke ignites his soul for 6 seconds, gaining 40 to 70% (based on level) bonus attack speed and 40/45/50/55/60% (+ 2% per 100 AP) bonus movement speed for the duration, with the latter decaying to 20% over 1 second after 1.5 seconds have elapsed. While active, Locke also stores 40/80/120/160/200 (+ 120% AP) of grey health on his health bar equal to 100% of the post-mitigation damage he takes from enemy champions, up to a cap, plus the total amount of health lost from Soul Ignition's health resource. This is increased by up to 40 to 200 (based on level) (+ 20% AP) based on his missing health and Soul Ignition's elapsed duration.",
-        "After 0.5 seconds, Soul Ignition can be recast within the duration, and does so automatically afterwards.",
-        "Recast: Locke ends Soul Ignition and consumes his current grey health to heal for the same amount.",
-        "Soul Ignition's recast can be used while affected by cast-inhibiting crowd control.",
-        "Initial Cost: 50/55/60/65/70 mana.",
-        "Cost: 0.5% current health per 0.25 seconds for 6 seconds.",
-        "Cooldown: 18/17/16/15/14 seconds.",
-        "Cast Time: None."
-       ]
-      },
-      {
-       "ability": "Ashen Pursuit - E",
-       "details": [
-        "Active: Locke blinks to the target location, dealing 40/50/60/70/80 (+ 40% AP) magic damage to all nearby enemies upon arrival.",
-        "For the next 4 seconds, Locke gains 275 bonus range and can declare an attack command (default: MB2 / right-click) against an enemy unit. After 0.1 seconds or if the declared attack target is within his attack range, Locke ends Ashen Pursuit and dash in the target's direction, dealing 40/60/80/100/120 (+ 40% AP) magic damage to enemies he passes through as well as those around him, and applying on-hit effects to the primary target if they were hit.",
-        "Scoring a takedown against an enemy champion resets Ashen Pursuit's cooldown.",
-        "Locke loses the bonus attack range and cannot perform the dash while he is immobilize (excluding berserk and taunt) or ground.",
-        "Cost: 30 mana.",
-        "Cooldown: 10 seconds.",
-        "Cast Time: 0.5 seconds, Target Range: 375, Queue Threshold: 0.175 seconds."
-       ]
-      },
-      {
-       "ability": "Purgatory - R",
-       "details": [
-        "Active: Locke throws a totem artifact that travels to the target location over 0.5 seconds. After a 0.25-second delay of its landing, the totem rises into the air and fires latching nails onto all enemies around it, dealing them 150/225/300 (+ 60% AP) magic damage, slow them by 99% decaying over 2 seconds, and marking enemy champions hit for 5 seconds. Marked enemies are execute below 10/11/12% (+ 0.5% per Sealed Champion stack) of their maximum health. Successful executions refresh the duration of the mark on all affected targets.",
-        "At the end of the mark's duration, if at least one champion was executed, the totem seals away the souls of all executed champions and drops itself onto the ground, both over 2.25 seconds. It then remains on the ground for a duration equal to Purgatory's remaining cooldown, but for no less than 10 seconds. Locke can retrieve it by moving near it. Upon retrieving the totem, Purgatory's current cooldown is reduced by 20% for each champion sealed, and Locke gains a Sealed Champion stack per champion.",
-        "Cost: 100 mana.",
-        "Cooldown: 120/100/80 seconds.",
-        "Cast Time: 0.5 seconds, Target Range: 950, Effect Radius: 400, Queue Threshold: 0.5 seconds."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Aphelios",
-     "slug": "aphelios",
-     "id": null,
-     "type": "buff",
-     "summary": "Since his nerfs earlier this year, Aphelios has fallen in priority and win rate. With some power budget freed up, we're pulling back on some of those earlier nerfs to highlight each gun's unique strengths.",
-     "changes": [
-      {
-       "ability": "Calibrum",
-       "details": [
-        "Bonus AD ratio increased to 15% bonus AD from 10%."
-       ]
-      },
-      {
-       "ability": "Onslaught",
-       "details": [
-        "AD ratio increased to 20 to 41% (based on level) AD from 19 to 40% (based on level) AD."
-       ]
-      },
-      {
-       "ability": "Duskwave",
-       "details": [
-        "Bonus AD ratio increased to 15 to 21% (based on level) bonus AD from 10 to 16% (based on level)."
-       ]
-      },
-      {
-       "ability": "Sentry",
-       "details": [
-        "Bonus AD ratio increased to 34 to 52% (based on level) bonus AD from 30 to 48% (based on level)."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Draven",
-     "slug": "draven",
-     "id": null,
-     "type": "buff",
-     "summary": "As the marksman meta has evolved around crit, on-hit, and caster builds, Draven has fallen behind. We're buffing his heavy-AD pattern instead of trying to redirect his itemization.",
-     "changes": [
-      {
-       "ability": "Stand Aside",
-       "details": [
-        "Cooldown reduced to 16/15/14/13/12 seconds from 18/17/16/15/14."
-       ]
-      },
-      {
-       "ability": "Whirling Death",
-       "details": [
-        "Damage modifier changed to 100 to 50% (based on enemies hit) from 100 to 40% (based on enemies hit)."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Kai'Sa",
-     "slug": "kaisa",
-     "id": null,
-     "type": "buff",
-     "summary": "Kai'Sa has struggled to get through lane and find her big Killer Instinct moments, so we're buffing her fallback W pattern early and her later-game backline dive threat.",
-     "changes": [
-      {
-       "ability": "Void Seeker",
-       "details": [
-        "Cooldown reduced to 20/18.5/17/15.5/14 seconds from 22/20/18/16/14."
-       ]
-      },
-      {
-       "ability": "Killer Instinct",
-       "details": [
-        "Base shield increased to 100/150/200 from 70/90/110."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "LeBlanc",
-     "slug": "leblanc",
-     "id": null,
-     "type": "buff",
-     "summary": "We want to better reward LeBlanc players for landing some of her less guaranteed damage, rather than giving her more gank or lane support—both of which she does really well already.",
-     "changes": [
-      {
-       "ability": "Mimic: Sigil of Malice",
-       "details": [
-        "Base damage increased to 70/150/230 from 70/140/210.",
-        "Mark base damage increased to 140/300/460 from 140/280/420."
-       ]
-      },
-      {
-       "ability": "Mimic: Distortion",
-       "details": [
-        "Base damage increased to 150/315/480 from 150/300/450."
-       ]
-      },
-      {
-       "ability": "Mimic: Ethereal Chains",
-       "details": [
-        "Base damage increased to 70/150/230 from 70/140/210.",
-        "Fracture base damage increased to 140/300/460 from 140/280/420."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Olaf",
-     "slug": "olaf",
-     "id": null,
-     "type": "buff",
-     "summary": "Olaf used to be a staple in the jungle but has been out of favor for a while now, despite our earlier attempts this season to help him out. We are looking to give him a bit more power to entice him back into the wilderness.",
-     "changes": [
-      {
-       "ability": "Undertow",
-       "details": [
-        "Bonus monster damage increased to 20/45/70/95/120 from 20/35/50/65/80."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Poppy",
-     "slug": "poppy",
-     "id": null,
-     "type": "buff",
-     "summary": "Jungle class diversity has been dominated almost exclusively by fighters for a while now, and we think Poppy is a good pick for a tankier counter option into many of the fighter junglers at the top of the meta. This buff is aimed at her jungle clear and gank windows while minimizing top and support impact.",
-     "changes": [
-      {
-       "ability": "Hammer Shock",
-       "details": [
-        "Monster damage cap increased to 75/105/135/165/195 from 50/80/110/140/170."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Qiyana",
-     "slug": "qiyana",
-     "id": null,
-     "type": "buff",
-     "summary": "Another class that's underrepresented in the jungle is assassins. We feel Qiyana is a great choice for a buff as she's recently been on the lower end of balanced in the jungle, so we're giving her a jungle-focused buff to help bring her back without meaningfully juicing mid lane.",
-     "changes": [
-      {
-       "ability": "Edge of Ixtal",
-       "details": [
-        "Monster damage increased to 175% from 155%."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Vex",
-     "slug": "vex",
-     "id": null,
-     "type": "buff",
-     "summary": "We feel Vex has had less of an impact in her games than we think she should, so we're giving her a quality of life buff that should make her reset pattern feel smoother so she can have more pop off giga plays.",
-     "changes": [
-      {
-       "ability": "Looming Darkness",
-       "details": [
-        "Cooldown reduced to 12 seconds from 13."
-       ]
-      },
-      {
-       "ability": "Shadow Surge",
-       "details": [
-        "Reset time window increased to 8 seconds from 6."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Zaahen",
-     "slug": "zaahen",
-     "id": null,
-     "type": "buff",
-     "summary": "Zaahen is already seeing more play across audiences, so we're giving him more room to fish for his early trade patterns and engage in mid game skirmishes without raising his scaling ceiling.",
-     "changes": [
-      {
-       "ability": "Dreaded Return",
-       "details": [
-        "Cooldown reduced to 14/13.5/13/12.5/12 seconds from 16/15/14/13/12."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Bard",
-     "slug": "bard",
-     "id": null,
-     "type": "nerf",
-     "summary": "Bard has been a tanky roaming meta staple for much of the season, so we're trimming his damage so tank Bard doesn't get to hit nearly as hard without investing in AP.",
-     "changes": [
-      {
-       "ability": "Traveler's Call",
-       "details": [
-        "Base Meep damage reduced to 30 from 35.",
-        "Meep damage per 5 Chimes reduced to 6 from 10."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Brand",
-     "slug": "brand",
-     "id": null,
-     "type": "nerf",
-     "summary": "Brand continues to dominate bot lane for most players, so we're nerfing his early passive detonation damage while offsetting some of that hit for more skilled players and supports through mana tuning.",
-     "changes": [
-      {
-       "ability": "Stats",
-       "details": [
-        "Base mana regeneration increased to 11 from 9."
-       ]
-      },
-      {
-       "ability": "Blaze",
-       "details": [
-        "Base detonation damage reduced to 6 to 12% (based on level) of target's maximum health from 8 to 12% (based on level)."
-       ]
-      },
-      {
-       "ability": "Conflagration",
-       "details": [
-        "Mana cost increased to 90 at all ranks from 70/75/80/85/90."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Cassiopeia",
-     "slug": "cassiopeia",
-     "id": null,
-     "type": "nerf",
-     "summary": "Cassiopeia has risen to the top of pro play presence, even before our 26.12 nerfs to her major competition. We would like to preserve some of her unique strengths, like her rewarding laning and slippery speed, but she should have a less gigantic health bar for when opponents actually lock her down!",
-     "changes": [
-      {
-       "ability": "Stats",
-       "details": [
-        "Health growth reduced to 98 from 104."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "K'Sante",
-     "slug": "ksante",
-     "id": null,
-     "type": "nerf",
-     "summary": "K'Sante has been a major beneficiary with Doran's Helm entering the mix in Season 2, so we're lightly tapping down his early reliability while still rewarding successful all-ins.",
-     "changes": [
-      {
-       "ability": "Footwork",
-       "details": [
-        "Base shield reduced to 70/112.5/155/197.5/240 from 80/120/160/200/240.",
-        "Bonus health ratio reduced to 13.5% bonus health from 15%."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Rek'Sai",
-     "slug": "reksai",
-     "id": null,
-     "type": "nerf",
-     "summary": "Rek'Sai's combination of dueling power and mobility has made her too successful at high ranks, so we're shaving down her early-to-mid burst windows while preserving her unique map movement and longer fight pattern.",
-     "changes": [
-      {
-       "ability": "Furious Bite",
-       "details": [
-        "Base damage reduced to 70/95/120/145/170 from 80/108/136/164/192.",
-        "Bonus AD ratio reduced to 60% bonus AD from 64%.",
-        "Maximum Fury damage modifier reduced to 120% from 125%.",
-        "Increased base damage reduced to 84/114/144/174/204 from 100/135/170/205/240.",
-        "Increased bonus AD ratio reduced to 72% bonus AD from 80%."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Sion",
-     "slug": "sion",
-     "id": null,
-     "type": "nerf",
-     "summary": "Sion has been resilient in both solo queue and pro play for a long time, so we're weakening some of his reliable early lane power and resource access without decimating his core tank fantasy.",
-     "changes": [
-      {
-       "ability": "Decimating Smash",
-       "details": [
-        "Minimum base damage reduced to 30/45/60/75/90 from 40/60/80/100/120."
-       ]
-      },
-      {
-       "ability": "Soul Furnace",
-       "details": [
-        "Mana cost increased to 75/80/85/90/95 from 65/70/75/80/85."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Diana",
-     "slug": "diana",
-     "id": null,
-     "type": "change",
-     "summary": "",
-     "changes": [
-      {
-       "ability": "Moonfall",
-       "details": [
-        "Bug Fix: Fixed a bug where the VFX may not play properly around different areas of the map."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Rumble",
-     "slug": "rumble",
-     "id": null,
-     "type": "change",
-     "summary": "Rumble has been an extremely reliable blind-pick top laner for a long time, so we're lowering some of his early staying power and base damage while keeping his scaling pattern intact.",
-     "changes": [
-      {
-       "ability": "Flamespitter",
-       "details": [
-        "Base damage per tick reduced to 4.17/6.25/8.33/10.42/12.5 from 5/7.08/9.17/11.25/13.33.",
-        "AP ratio per tick increased to 8.75% AP from 8.333% AP."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Senna",
-     "slug": "senna",
-     "id": null,
-     "type": "change",
-     "summary": "Senna players have moved over to a much stronger Bot lane farming pattern, so we're softening her farming and Shiv synergy while also tuning her DPS around having access to more souls. The Doran's Helm nerf should do the rest of the work necessary to get her to the right power level between roles.",
-     "changes": [
-      {
-       "ability": "General",
-       "details": [
-        "Critical damage modifier reduced to 85% from 90%."
-       ]
-      },
-      {
-       "ability": "Absolution",
-       "details": [
-        "Minions and lessers monsters Senna kill Mist Wraith drop chance reduced to 5% from 10%.",
-        "Lesser minions and lesser monsters killed by allied Mist Wraith drop chance increased to 32% from 28%."
-       ]
-      },
-      {
-       "ability": "Piercing Darkness",
-       "details": [
-        "Cooldown refund changed to on-attack from on-hit."
-       ]
-      }
-     ]
-    }
-   ],
-   "items": [
-    {
-     "name": "Doran's Helm",
-     "slug": "dorans-helm",
-     "id": null,
-     "type": "nerf",
-     "summary": "We overshot a bit with the 26.11 Doran's Helm buff, so we're tapping it back down while keeping the base health high and targeting the users it's overperforming on.",
-     "changes": [
-      {
-       "ability": "General",
-       "details": [
-        "Armor reduced to 8 from 10.",
-        "Magic resistance reduced to 8 from 10.",
-        "Health increased to 150 from 140."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Imperial Mandate",
-     "slug": "imperial-mandate",
-     "id": "4005",
-     "type": "change",
-     "summary": "Imperial Mandate has landed softly, and the build path has been too awkward for many of its likely users, especially supports. We're smoothing out the path and shifting some of its power accordingly.",
-     "changes": [
-      {
-       "ability": "General",
-       "details": [
-        "New Recipe: Amplifying Tome + Bandleglass Mirror + Amplifying Tome + 700 gold = 2400 gold.",
-        "Old Recipe: Blasting Wand + Bandleglass Mirror + 650 gold = 2400 gold.",
-        "Ability power reduced to 60 from 65.",
-        "Control ability haste increased to 20 from 15.",
-        "Command Vulnerable debuff increased to 7% from 6%."
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Serpent's Fang",
-     "slug": "serpents-fang",
-     "id": "6695",
-     "type": "change",
-     "summary": "",
-     "changes": [
-      {
-       "ability": "General",
-       "details": [
-        "Bug Fix: Fixed a bug where Shield Reaver damage applied Omnivamp."
-       ]
-      }
-     ]
-    }
-   ],
-   "runes": [],
-   "systems": [
-    {
-     "name": "Baron Nashor",
-     "slug": "baron-nashor",
-     "id": null,
-     "type": "change",
-     "summary": null,
-     "changes": [
-      {
-       "ability": "General",
-       "details": [
-        "Bug Fix: Fixed a bug where max stacks of Void Corruption was higher than intended."
-       ]
-      }
-     ]
-    }
-   ]
-  },
   "26.14": {
    "champions": [
     {
@@ -10266,6 +9756,437 @@
      ]
     }
    ]
+  },
+  "26.24": {
+   "champions": [
+    {
+     "name": "Akshan",
+     "slug": "akshan",
+     "id": null,
+     "type": "buff",
+     "summary": "Akshan has been sitting at a fairly low pick rate, and has moved entirely off of on-hit itemizations despite having a kit that looks like it should be great with them. We are buffing those synergies to help balance out his crit and his on-hit builds.",
+     "changes": [
+      {
+       "ability": "Heroic Swing",
+       "details": [
+        "Base damage per shot increased to 12/21/30/39/48 from 8/16/24/32/40.",
+        "On-hit and on-attack damage increased to 30% from 25%.",
+        "Bug Fix: Runaan's Hurricane no longer ignores the on-attack damage modifier."
+       ]
+      },
+      {
+       "ability": "Comeuppance",
+       "details": [
+        "New Effect: Bullet now apply on-hit and on-attack effects at 30% damage."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Ivern",
+     "slug": "ivern",
+     "id": null,
+     "type": "buff",
+     "summary": "Ivern's most often played as a pocket pick, so his performance looks better than it actually is. He's balanced when using his normal enchanter build, but his AP-centric ones are very weak. We want to give him some more itemization variety, so we're playing up his AP ratios and compensating his base stats to make his AP builds a bit more viable while not completely overpowering.",
+     "changes": [
+      {
+       "ability": "Rootcaller",
+       "details": [
+        "AP ratio increased to 80% AP from 70% AP."
+       ]
+      },
+      {
+       "ability": "Brushmaker",
+       "details": [
+        "Passive on-hit base damage increased to 20/30/40/50/60 from 20/27.5/35/42.5/50.",
+        "Passive on-hit AP ratio increased to 30% AP from 20% AP."
+       ]
+      },
+      {
+       "ability": "Triggerseed",
+       "details": [
+        "Base shield reduced to 75/110/145/180/215 from 75/115/155/195/235.",
+        "AP ratio increased to 60% AP from 50% AP."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Kennen",
+     "slug": "kennen",
+     "id": null,
+     "type": "buff",
+     "summary": "Kennen is overall feeling quite weak, so we're looking to buff both his AP and attack-focused playstyles. For the attacking side, we're making Lightning Rush more generous, since he has to give up damage to refresh the buff in the first place. For the mage side of things, we're spiking his teamfight outputs earlier so that he has valuable contributions to those early top-side skirmishes.",
+     "changes": [
+      {
+       "ability": "Lightning Rush",
+       "details": [
+        "Bonus attack speed duration increased to 5 seconds from 4.",
+        "Bonus attack speed increased to 50/65/80/95/110% from 50/60/70/80/90%."
+       ]
+      },
+      {
+       "ability": "Slicing Maelstrom",
+       "details": [
+        "Base damage per bolt increased to 50/85/120 from 40/80/120."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Neeko",
+     "slug": "neeko",
+     "id": null,
+     "type": "buff",
+     "summary": "Neeko's been feeling on the weaker side, even for her most dedicated mains. So, we are giving her a buff that should help out both her support and mid players... and maybe even her on-hit players? (There has to be at least five of you.)",
+     "changes": [
+      {
+       "ability": "Stats",
+       "details": [
+        "Attack speed ratio increased to 0.7 from 0.67."
+       ]
+      },
+      {
+       "ability": "Shapesplitter",
+       "details": [
+        "New Effect: Passive on-hit damage now scales with 30% bonus AD."
+       ]
+      },
+      {
+       "ability": "Tangle-Barbs",
+       "details": [
+        "Minimum root duration increased to 0.9/1.1/1.3/1.5/1.7 seconds from 0.7/0.9/1.1/1.3/1.5."
+       ]
+      },
+      {
+       "ability": "Cafe Cuties Neeko",
+       "details": [
+        "Undocumented/Bug Fix: Tail now has proper physics while she is in her Run Animation.",
+        "Undocumented / Bug Fix: Now properly displays her special heart VFX when disguising as Nidalee."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nocturne",
+     "slug": "nocturne",
+     "id": null,
+     "type": "buff",
+     "summary": "Nocturne has really felt the repercussions of his high pro presence, so we're giving him some buffs to compensate. We want to keep ultimate cooldowns in check, so instead we're focusing on his combat once he's already shown up to the fight.",
+     "changes": [
+      {
+       "ability": "Stats",
+       "details": [
+        "Attack damage growth increased to 3 from 2.6.",
+        "Armor growth increased to 4.6 from 4.2.",
+        "Magic resistance growth increased to 2.05 from 1.55."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Rumble",
+     "slug": "rumble",
+     "id": null,
+     "type": "buff",
+     "summary": "Rumble has been a staple pick in pro play while underperforming for everyone else. True to its name, his Equalizer tends to be slightly stronger at lower elo where players soak in it a bit longer, so we are buffing it to help normalize his power across all tiers of play.",
+     "changes": [
+      {
+       "ability": "The Equalizer",
+       "details": [
+        "AP ratio per second increased to 48% AP from 40% AP."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Ryze",
+     "slug": "ryze",
+     "id": null,
+     "type": "buff",
+     "summary": "Ryze is one of mid lane's worst-performing mages at the present and we'd like him to be viable, especially as a late game carry. So we're buffing the late game potential of EQEQEQEQEQEQ.",
+     "changes": [
+      {
+       "ability": "Overload",
+       "details": [
+        "AP ratio increased to 60% AP from 55% AP."
+       ]
+      },
+      {
+       "ability": "Spell Flux",
+       "details": [
+        "AP ratio increased to 60% AP from 50% AP."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Vayne",
+     "slug": "vayne",
+     "id": null,
+     "type": "buff",
+     "summary": "We've been careful around Vayne buffs for a while now, and with a relatively weak showing at worlds we feel comfortable that we can buff her without pushing top over the… top.",
+     "changes": [
+      {
+       "ability": "Tumble",
+       "details": [
+        "AD ratio increased to 85/95/105/115/125% AD from 75/85/95/105/115% AD."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Briar",
+     "slug": "briar",
+     "id": null,
+     "type": "nerf",
+     "summary": "Briar has been one of the winningest jungles through average elos for a while now, so we are going to target a couple different sources of her damage output this patch.",
+     "changes": [
+      {
+       "ability": "Head Rush",
+       "details": [
+        "Bonus AD ratio reduced to 60% bonus AD from 80%."
+       ]
+      },
+      {
+       "ability": "Chilling Scream",
+       "details": [
+        "Terrain base damage reduced to 120/185/250/315/380 from 140/215/290/365/440.",
+        "Terrain bonus AD ratio reduced to 200% bonus AD from 240%."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Darius",
+     "slug": "darius",
+     "id": null,
+     "type": "nerf",
+     "summary": "Dario chop man was overbuffed a bit with the Q cooldown change a few patches ago. We are quite happy with the change itself as it really helped broaden his itemization, but we're hitting his passive AD scaling to compensate.",
+     "changes": [
+      {
+       "ability": "Hemorrhage",
+       "details": [
+        "Total bleed bonus AD ratio per stack reduced to 25% bonus AD from 30%."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Ekko",
+     "slug": "ekko",
+     "id": null,
+     "type": "nerf",
+     "summary": "Ekko mid's win rate has climbed pretty high, and his ban rate is catching up quickly behind him. So, we are giving him some minor stats nerfs that should bring down his power a bit with minimal impact to how he feels to play.",
+     "changes": [
+      {
+       "ability": "Stats",
+       "details": [
+        "Mana growth reduced to 60 from 70.",
+        "Base health regeneration reduced to 8 from 9."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Kai'Sa",
+     "slug": "kaisa",
+     "id": null,
+     "type": "nerf",
+     "summary": "Kai'Sa has been one of the main meta staple ADCs in solo queue for a long while now, so we're hitting one of her core damage sources just a bit to help with the diversity in the lane.",
+     "changes": [
+      {
+       "ability": "Icathian Rain",
+       "details": [
+        "Base damage per missile reduced to 35/50/65/80/95 from 40/55/70/85/100.",
+        "AP ratio per missile reduced to 15% AP from 20% AP."
+       ]
+      },
+      {
+       "ability": "Supercharge",
+       "details": [
+        "Bug Fix: Fixed a bug for WASD controls where repeatedly pressing E during the charge would cause her to stop moving."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Leona",
+     "slug": "leona",
+     "id": null,
+     "type": "nerf",
+     "summary": "Leona is sitting above almost every tank support option by a pretty large margin. We're just delivering a straightforward durability nerf to bring her more in line with other tanks and accentuate when buffs like Aftershock and Eclipse are down.",
+     "changes": [
+      {
+       "ability": "Stats",
+       "details": [
+        "Base armor reduced to 38 from 43."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Shaco",
+     "slug": "shaco",
+     "id": null,
+     "type": "nerf",
+     "summary": "AP Shaco performs substantially better than AD Shaco and is one of the strongest builds in the game, so we're here to nerf its damage output, compensating AD Shaco in the process. Also, AD Shaco players: Umbral Glaive. You're welcome.",
+     "changes": [
+      {
+       "ability": "Jack in the Box",
+       "details": [
+        "Multi-target AP ratio reduced to 10% AP from 12% AP.",
+        "Single-target AP ratio reduced to 15% AP from 18% AP."
+       ]
+      },
+      {
+       "ability": "Two-Shiv Poison",
+       "details": [
+        "Backstab base damage reduced to 15 to 30 (based on level) from 15 to 50 (based on level).",
+        "New Effect: Backstab damage now scales with 10% bonus AD."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Wukong",
+     "slug": "wukong",
+     "id": null,
+     "type": "nerf",
+     "summary": "Wukong has been running the rift ever since his buffs in 26.10. It's nice to be in a place where his performance for regular players finally outpaces pro, but he's dominating too hard. We're taking aim at how frequently he can run over teamfights, especially with how much ability haste he already buys. We'd like there to be more downtime where he's not at full power.",
+     "changes": [
+      {
+       "ability": "Warrior Trickster",
+       "details": [
+        "Clone damage reduced to 35/40/45/50/55% from 40/45/50/55/60%."
+       ]
+      },
+      {
+       "ability": "Cyclone",
+       "details": [
+        "Cooldown increased to 130/120/110 seconds from 130/110/90."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Xayah",
+     "slug": "xayah",
+     "id": null,
+     "type": "nerf",
+     "summary": "Xayah has crept up in pick and ban rate gradually as players have taken her to the top of the ADC pool. We are tapping her down slightly.",
+     "changes": [
+      {
+       "ability": "Stats",
+       "details": [
+        "Attack damage growth reduced to 3 from 3.5."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Akali",
+     "slug": "akali",
+     "id": null,
+     "type": "change",
+     "summary": "",
+     "changes": [
+      {
+       "ability": "KDA FIRESTARTER Ignition Akali",
+       "details": [
+        "Added toggle emote for her ushanka."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nasus",
+     "slug": "nasus",
+     "id": null,
+     "type": "change",
+     "summary": "",
+     "changes": [
+      {
+       "ability": "Fury of the Sands",
+       "details": [
+        "Bug Fix: Fixed a bug where the aura radius did not increase when gaining size."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Ziggs",
+     "slug": "ziggs",
+     "id": null,
+     "type": "change",
+     "summary": "It's good to have dreams. Ours is Ziggs becoming a viable mid laner again. He fares a little better in bot lane, so we're skewing this buff toward mid specifically by increasing the value of experience.",
+     "changes": [
+      {
+       "ability": "Stats",
+       "details": [
+        "Base mana reduced to 420 from 480.",
+        "Mana growth increased to 40 from 23.5."
+       ]
+      },
+      {
+       "ability": "Satchel Charge",
+       "details": [
+        "Base damage increased to 70/115/160/205/250 from 70/105/140/175/210."
+       ]
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "name": "Iceborn Gauntlet",
+     "slug": "iceborn-gauntlet",
+     "id": "6662",
+     "type": "buff",
+     "summary": "Chilly Mittens has been frozen in time; We are buffing it so it can get back into the running as one of the cool kids on the block again.",
+     "changes": [
+      {
+       "ability": "General",
+       "details": [
+        "Ability haste increased to 20 from 15."
+       ]
+      }
+     ]
+    }
+   ],
+   "runes": [
+    {
+     "name": "Aftershock",
+     "slug": "aftershock",
+     "id": "8439",
+     "type": "change",
+     "summary": null,
+     "changes": [
+      {
+       "ability": "General",
+       "details": [
+        "Bug Fix: Fixed a bug where the cooldown was refreshed after revive states."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Glacial Augment",
+     "slug": "glacial-augment",
+     "id": "8351",
+     "type": "change",
+     "summary": null,
+     "changes": [
+      {
+       "ability": "General",
+       "details": [
+        "Bug Fix: Fixed a bug where the cooldown was refreshed after revive states."
+       ]
+      }
+     ]
+    }
+   ],
+   "systems": []
   }
  },
  "snapshots": [
@@ -10380,61 +10301,133 @@
    "pr": 5.71,
    "br": 3.64,
    "games": 159708
+  },
+  {
+   "date": "2026-12-02",
+   "patch": "16.23",
+   "wr": 51.1,
+   "pr": 5.7,
+   "br": 3.63,
+   "games": 167475
+  },
+  {
+   "date": "2026-12-03",
+   "patch": "16.23",
+   "wr": 51.11,
+   "pr": 5.69,
+   "br": 3.62,
+   "games": 177740
+  },
+  {
+   "date": "2026-12-04",
+   "patch": "16.23",
+   "wr": 51.09,
+   "pr": 5.69,
+   "br": 3.61,
+   "games": 188338
+  },
+  {
+   "date": "2026-12-05",
+   "patch": "16.23",
+   "wr": 51.08,
+   "pr": 5.69,
+   "br": 3.6,
+   "games": 200098
+  },
+  {
+   "date": "2026-12-06",
+   "patch": "16.23",
+   "wr": 51.09,
+   "pr": 5.69,
+   "br": 3.59,
+   "games": 212290
+  },
+  {
+   "date": "2026-12-07",
+   "patch": "16.23",
+   "wr": 51.08,
+   "pr": 5.68,
+   "br": 3.59,
+   "games": 223020
+  },
+  {
+   "date": "2026-12-08",
+   "patch": "16.23",
+   "wr": 51.07,
+   "pr": 5.69,
+   "br": 3.59,
+   "games": 233803
+  },
+  {
+   "date": "2026-12-09",
+   "patch": "16.24",
+   "wr": 50.72,
+   "pr": 5.53,
+   "br": 3.24,
+   "games": 4793
+  },
+  {
+   "date": "2026-12-10",
+   "patch": "16.24",
+   "wr": 50.77,
+   "pr": 5.52,
+   "br": 3.46,
+   "games": 10104
   }
  ],
  "insights": {
   "v": 4,
-  "date": "2026-12-01",
-  "patch": "16.23",
-  "games": 159708,
-  "early": false,
+  "date": "2026-12-10",
+  "patch": "16.24",
+  "games": 7835,
+  "early": true,
   "nerf": {
    "groups": [
     {
      "group": "low",
      "name": "Iron to Gold",
-     "wr": 46.97,
+     "wr": 47.37,
      "line": 54.0,
-     "gap": -7.03,
-     "br": 1.6,
-     "games": 216214
+     "gap": -6.63,
+     "br": 1.4,
+     "games": 11057
     },
     {
      "group": "high",
      "name": "Platinum to Diamond 3",
-     "wr": 48.7,
-     "line": 53.38,
-     "gap": -4.68,
-     "br": 2.8,
-     "games": 202264
+     "wr": 48.92,
+     "line": 53.39,
+     "gap": -4.47,
+     "br": 2.6,
+     "games": 9879
     },
     {
      "group": "elite",
      "name": "Diamond 2 and up",
-     "wr": 49.87,
+     "wr": 50.83,
      "line": 54.0,
-     "gap": -4.13,
-     "br": 4.3,
-     "games": 62067
+     "gap": -3.17,
+     "br": 4.1,
+     "games": 3111
     }
    ],
    "nearest": "Diamond 2 and up",
-   "gap": -4.13,
-   "odds": 3,
+   "gap": -3.17,
+   "odds": 4,
    "oddsRange": [
-    2,
-    5
+    3,
+    6
    ],
    "oddsOf": [
-    9,
-    315
+    38,
+    913
    ],
-   "oddsChamps": 62,
-   "oddsNerfed": 5,
+   "oddsChamps": 136,
+   "oddsNerfed": 22,
    "banRule": false,
    "bin": [
-    -99,
-    -4
+    -4,
+    -2
    ],
    "base": 5.3,
    "baseOf": [
@@ -10445,14 +10438,14 @@
     {
      "name": "Iron to Diamond 3",
      "what": "win rate",
-     "value": 47.96,
+     "value": 48.19,
      "line": 48.5,
      "under": true
     },
     {
      "name": "Diamond 2 and up",
      "what": "picked or banned",
-     "value": 10.5,
+     "value": 10.0,
      "line": 7.5,
      "under": false
     }
@@ -10464,570 +10457,192 @@
     161
    ],
    "source": "https://www.leagueoflegends.com/en-us/news/dev/dev-balance-framework-update/",
-   "patch": "16.23",
-   "date": "2026-12-01"
+   "patch": "16.24",
+   "date": "2026-12-10"
   },
   "sites": {
    "rows": [
     {
      "site": "Lolalytics",
      "filter": "Emerald+, ranked solo/duo, jungle",
-     "wr": 51.08,
-     "tier": "B+",
-     "avg": 51.67,
-     "fair": 49.41,
-     "games": 159708,
+     "wr": 50.8,
+     "tier": "A",
+     "avg": 50.93,
+     "fair": 49.87,
+     "games": 7835,
      "live": true,
      "url": "https://lolalytics.com/lol/khazix/build/?lane=jungle&tier=emerald_plus"
     },
     {
      "site": "Lolalytics",
      "filter": "Platinum+, ranked solo/duo, jungle",
-     "wr": 50.32,
-     "tier": "B",
-     "avg": 51.17,
-     "fair": 49.15,
-     "games": 264331,
+     "wr": 50.18,
+     "tier": "A-",
+     "avg": 50.63,
+     "fair": 49.55,
+     "games": 12990,
      "live": true,
      "url": "https://lolalytics.com/lol/khazix/build/?lane=jungle&tier=platinum_plus"
     },
     {
      "site": "Lolalytics",
      "filter": "All ranks, ranked solo/duo, jungle",
-     "wr": 48.41,
-     "tier": "C+",
+     "wr": 48.72,
+     "tier": "B",
      "avg": 50.0,
-     "fair": 48.41,
-     "games": 481347,
+     "fair": 48.72,
+     "games": 24047,
      "live": true,
      "url": "https://lolalytics.com/lol/khazix/build/?lane=jungle&tier=all"
     },
     {
      "site": "op.gg",
      "filter": "Emerald+, ranked solo/duo, jungle",
-     "wr": 49.43,
-     "tier": "Tier 3",
+     "wr": 50.24,
+     "tier": "Tier 2",
      "avg": null,
      "fair": null,
-     "games": 146351,
-     "ci": 0.3,
+     "games": 1441,
+     "ci": 2.6,
      "live": true,
      "url": "https://op.gg/lol/champions/khazix/build/jungle"
-    },
-    {
-     "site": "League of Graphs",
-     "filter": "Platinum+, ranked and normal games, last 2 days",
-     "wr": 48.9,
-     "tier": "E tier",
-     "fair": null,
-     "games": 65496,
-     "read": "2026-12-01",
-     "patch": "16.23",
-     "url": "https://www.leagueofgraphs.com/champions/stats/khazix/jungle",
-     "live": false
-    },
-    {
-     "site": "lolstats.gg",
-     "filter": "Platinum+",
-     "wr": 49.3,
-     "tier": null,
-     "fair": null,
-     "games": null,
-     "read": "2026-12-01",
-     "patch": "16.23",
-     "url": "https://lolstats.gg/en/champions/khazix/build",
-     "live": false
     }
    ],
-   "fairLow": 48.41,
-   "fairHigh": 49.41,
-   "patch": "16.23",
-   "date": "2026-12-01"
+   "fairLow": 48.72,
+   "fairHigh": 49.87,
+   "patch": "16.24",
+   "date": "2026-12-10"
   },
   "ranks": {
    "rows": [
     {
      "rank": "Iron",
-     "wr": 38.1,
-     "avg": 43.01,
-     "vs": -4.91,
-     "games": 11083,
-     "se": 0.46
+     "wr": 37.38,
+     "avg": 45.31,
+     "vs": -7.93,
+     "games": 527,
+     "se": 2.11
     },
     {
      "rank": "Bronze",
-     "wr": 44.51,
-     "avg": 48.49,
-     "vs": -3.98,
-     "games": 39397,
-     "se": 0.25
+     "wr": 47.75,
+     "avg": 49.31,
+     "vs": -1.56,
+     "games": 1931,
+     "se": 1.14
     },
     {
      "rank": "Silver",
-     "wr": 46.5,
-     "avg": 49.21,
-     "vs": -2.71,
-     "games": 68499,
-     "se": 0.19
+     "wr": 46.84,
+     "avg": 49.59,
+     "vs": -2.75,
+     "games": 3563,
+     "se": 0.84
     },
     {
      "rank": "Gold",
-     "wr": 47.32,
-     "avg": 49.95,
-     "vs": -2.63,
-     "games": 97165,
-     "se": 0.16
+     "wr": 47.71,
+     "avg": 50.03,
+     "vs": -2.32,
+     "games": 4930,
+     "se": 0.71
     },
     {
      "rank": "Platinum",
-     "wr": 49.17,
-     "avg": 50.51,
-     "vs": -1.34,
-     "games": 104623,
-     "se": 0.15
+     "wr": 49.25,
+     "avg": 50.24,
+     "vs": -0.99,
+     "games": 5155,
+     "se": 0.7
     },
     {
      "rank": "Emerald",
-     "wr": 50.22,
-     "avg": 51.21,
-     "vs": -0.99,
-     "games": 85940,
-     "se": 0.17
+     "wr": 49.59,
+     "avg": 50.68,
+     "vs": -1.09,
+     "games": 4190,
+     "se": 0.77
     },
     {
      "rank": "Diamond",
-     "wr": 51.9,
-     "avg": 52.2,
-     "vs": -0.3,
-     "games": 42115,
-     "se": 0.24
+     "wr": 50.93,
+     "avg": 51.02,
+     "vs": -0.09,
+     "games": 2038,
+     "se": 1.11
     },
     {
      "rank": "Master+",
-     "wr": 52.33,
-     "avg": 52.35,
-     "vs": -0.02,
-     "games": 31653,
-     "se": 0.28
+     "wr": 53.76,
+     "avg": 51.53,
+     "vs": 2.23,
+     "games": 1607,
+     "se": 1.24
     }
    ],
-   "patch": "16.23",
-   "date": "2026-12-01"
+   "patch": "16.24",
+   "date": "2026-12-10"
   },
   "counters": {
-   "base": 51.08,
-   "spread": 1.09,
-   "noise": 1.62,
-   "used": 66,
-   "hardest": [
-    {
-     "id": 107,
-     "name": "Rengar",
-     "img": "Rengar",
-     "raw": 48.6,
-     "wr": 48.9,
-     "rawEffect": -4.55,
-     "effect": -3.11,
-     "sd": 0.61,
-     "clear": true,
-     "games": 4566,
-     "meet": 2.86,
-     "banValue": 0.063,
-     "banClear": true
-    },
-    {
-     "id": 950,
-     "name": "Naafiri",
-     "img": "Naafiri",
-     "raw": 46.89,
-     "wr": 47.3,
-     "rawEffect": -3.71,
-     "effect": -2.63,
-     "sd": 0.59,
-     "clear": true,
-     "games": 5150,
-     "meet": 3.22,
-     "banValue": 0.121,
-     "banClear": true
-    },
-    {
-     "id": 120,
-     "name": "Hecarim",
-     "img": "Hecarim",
-     "raw": 49.15,
-     "wr": 49.4,
-     "rawEffect": -2.21,
-     "effect": -1.49,
-     "sd": 0.62,
-     "clear": true,
-     "games": 4372,
-     "meet": 2.74,
-     "banValue": 0.046,
-     "banClear": true
-    }
-   ],
-   "easiest": [
-    {
-     "id": 517,
-     "name": "Sylas",
-     "img": "Sylas",
-     "raw": 53.84,
-     "wr": 53.5,
-     "rawEffect": 2.25,
-     "effect": 1.49,
-     "sd": 0.63,
-     "clear": true,
-     "games": 4105,
-     "meet": 2.57,
-     "banValue": -0.062,
-     "banClear": false
-    },
-    {
-     "id": 141,
-     "name": "Kayn",
-     "img": "Kayn",
-     "raw": 52.52,
-     "wr": 52.4,
-     "rawEffect": 1.78,
-     "effect": 1.29,
-     "sd": 0.57,
-     "clear": true,
-     "games": 5567,
-     "meet": 3.49,
-     "banValue": -0.045,
-     "banClear": false
-    }
-   ],
+   "base": 50.8,
+   "spread": 3.05,
+   "noise": 3.06,
+   "used": 13,
+   "hardest": [],
+   "easiest": [],
    "flukes": [
     {
-     "id": 81,
-     "name": "Ezreal",
-     "img": "Ezreal",
-     "raw": 69.09,
-     "wr": 52.6,
-     "rawEffect": 3.49,
-     "effect": 0.09,
-     "sd": 1.08,
+     "id": 200,
+     "name": "Bel'Veth",
+     "img": "Belveth",
+     "raw": 37.5,
+     "wr": 47.0,
+     "rawEffect": -10.58,
+     "effect": -3.12,
+     "sd": 2.56,
      "clear": false,
-     "games": 55,
-     "meet": 0.03,
-     "banValue": -0.0,
+     "games": 112,
+     "meet": 1.43,
+     "banValue": 0.054,
      "banClear": false
     },
     {
-     "id": 75,
-     "name": "Nasus",
-     "img": "Nasus",
-     "raw": 69.62,
-     "wr": 53.2,
-     "rawEffect": 14.03,
-     "effect": 0.51,
-     "sd": 1.07,
+     "id": 154,
+     "name": "Zac",
+     "img": "Zac",
+     "raw": 60.23,
+     "wr": 53.1,
+     "rawEffect": 10.44,
+     "effect": 2.58,
+     "sd": 2.65,
      "clear": false,
-     "games": 79,
-     "meet": 0.05,
-     "banValue": -0.001,
+     "games": 88,
+     "meet": 1.12,
+     "banValue": -0.025,
      "banClear": false
     },
     {
-     "id": 29,
-     "name": "Twitch",
-     "img": "Twitch",
-     "raw": 68.85,
-     "wr": 54.1,
-     "rawEffect": 10.76,
-     "effect": 0.59,
-     "sd": 1.06,
+     "id": 143,
+     "name": "Zyra",
+     "img": "Zyra",
+     "raw": 59.32,
+     "wr": 52.3,
+     "rawEffect": 9.92,
+     "effect": 1.79,
+     "sd": 2.76,
      "clear": false,
-     "games": 122,
-     "meet": 0.08,
-     "banValue": -0.002,
+     "games": 59,
+     "meet": 0.75,
+     "banValue": -0.011,
      "banClear": false
     }
    ],
-   "bans": [
-    {
-     "id": 950,
-     "name": "Naafiri",
-     "img": "Naafiri",
-     "raw": 46.89,
-     "wr": 47.3,
-     "rawEffect": -3.71,
-     "effect": -2.63,
-     "sd": 0.59,
-     "clear": true,
-     "games": 5150,
-     "meet": 3.22,
-     "banValue": 0.121,
-     "banClear": true
-    },
-    {
-     "id": 107,
-     "name": "Rengar",
-     "img": "Rengar",
-     "raw": 48.6,
-     "wr": 48.9,
-     "rawEffect": -4.55,
-     "effect": -3.11,
-     "sd": 0.61,
-     "clear": true,
-     "games": 4566,
-     "meet": 2.86,
-     "banValue": 0.063,
-     "banClear": true
-    },
-    {
-     "id": 31,
-     "name": "Cho'Gath",
-     "img": "Chogath",
-     "raw": 48.4,
-     "wr": 48.8,
-     "rawEffect": -0.67,
-     "effect": -0.43,
-     "sd": 0.65,
-     "clear": false,
-     "games": 3783,
-     "meet": 2.37,
-     "banValue": 0.055,
-     "banClear": true
-    }
-   ],
-   "patch": "16.23",
-   "date": "2026-12-01"
+   "bans": [],
+   "patch": "16.24",
+   "date": "2026-12-10"
   },
-  "items": {
-   "slope": 0.44,
-   "sd": 1.6,
-   "fdr": 0.05,
-   "items": [
-    {
-     "id": 3026,
-     "name": "Guardian Angel",
-     "wr": 64.38,
-     "minute": 32,
-     "share": 11.87,
-     "games": 18952,
-     "expected": 59.3,
-     "vs": 5.1,
-     "se": 0.35,
-     "ci": 1.99,
-     "p": 0.0,
-     "reactive": false,
-     "clear": true
-    },
-    {
-     "id": 2517,
-     "name": "Endless Hunger",
-     "wr": 60.84,
-     "minute": 26,
-     "share": 2.81,
-     "games": 4482,
-     "expected": 57.5,
-     "vs": 3.3,
-     "se": 0.73,
-     "ci": 1.96,
-     "p": 0.0007,
-     "reactive": false,
-     "clear": true
-    },
-    {
-     "id": 6697,
-     "name": "Hubris",
-     "wr": 52.24,
-     "minute": 10,
-     "share": 23.28,
-     "games": 37176,
-     "expected": 50.2,
-     "vs": 2.1,
-     "se": 0.26,
-     "ci": 1.7,
-     "p": 0.015,
-     "reactive": false,
-     "clear": true
-    },
-    {
-     "id": 3179,
-     "name": "Umbral Glaive",
-     "wr": 51.48,
-     "minute": 11,
-     "share": 73.5,
-     "games": 117382,
-     "expected": 50.5,
-     "vs": 1.0,
-     "se": 0.15,
-     "ci": 2.06,
-     "p": 0.3358,
-     "reactive": false,
-     "clear": false
-    },
-    {
-     "id": 6694,
-     "name": "Serylda's Grudge",
-     "wr": 58.13,
-     "minute": 26,
-     "share": 32.03,
-     "games": 51152,
-     "expected": 57.4,
-     "vs": 0.7,
-     "se": 0.22,
-     "ci": 1.54,
-     "p": 0.3722,
-     "reactive": false,
-     "clear": false
-    },
-    {
-     "id": 3036,
-     "name": "Lord Dominik's Regards",
-     "wr": 58.09,
-     "minute": 26,
-     "share": 10.8,
-     "games": 17243,
-     "expected": 57.5,
-     "vs": 0.5,
-     "se": 0.38,
-     "ci": 1.56,
-     "p": 0.4878,
-     "reactive": false,
-     "clear": false
-    },
-    {
-     "id": 3814,
-     "name": "Edge of Night",
-     "wr": 57.06,
-     "minute": 24,
-     "share": 47.4,
-     "games": 75700,
-     "expected": 56.6,
-     "vs": 0.4,
-     "se": 0.18,
-     "ci": 1.32,
-     "p": 0.4974,
-     "reactive": false,
-     "clear": false
-    },
-    {
-     "id": 2520,
-     "name": "Bastionbreaker",
-     "wr": 55.66,
-     "minute": 21,
-     "share": 34.29,
-     "games": 54771,
-     "expected": 55.4,
-     "vs": 0.3,
-     "se": 0.21,
-     "ci": 1.06,
-     "p": 0.5811,
-     "reactive": false,
-     "clear": false
-    },
-    {
-     "id": 6698,
-     "name": "Profane Hydra",
-     "wr": 53.12,
-     "minute": 16,
-     "share": 3.27,
-     "games": 5222,
-     "expected": 53.2,
-     "vs": -0.1,
-     "se": 0.69,
-     "ci": 1.69,
-     "p": 0.9121,
-     "reactive": false,
-     "clear": false
-    },
-    {
-     "id": 6333,
-     "name": "Death's Dance",
-     "wr": 58.09,
-     "minute": 28,
-     "share": 3.24,
-     "games": 5180,
-     "expected": 58.5,
-     "vs": -0.4,
-     "se": 0.69,
-     "ci": 2.08,
-     "p": 0.7132,
-     "reactive": false,
-     "clear": false
-    },
-    {
-     "id": 6699,
-     "name": "Voltaic Cyclosword",
-     "wr": 52.87,
-     "minute": 17,
-     "share": 76.45,
-     "games": 122089,
-     "expected": 53.9,
-     "vs": -1.0,
-     "se": 0.14,
-     "ci": 1.04,
-     "p": 0.0503,
-     "reactive": false,
-     "clear": false
-    },
-    {
-     "id": 3156,
-     "name": "Maw of Malmortius",
-     "wr": 57.26,
-     "minute": 28,
-     "share": 4.7,
-     "games": 7510,
-     "expected": 58.5,
-     "vs": -1.3,
-     "se": 0.57,
-     "ci": 1.94,
-     "p": 0.1965,
-     "reactive": true,
-     "clear": false
-    },
-    {
-     "id": 3142,
-     "name": "Youmuu's Ghostblade",
-     "wr": 51.92,
-     "minute": 17,
-     "share": 14.21,
-     "games": 22697,
-     "expected": 53.7,
-     "vs": -1.8,
-     "se": 0.33,
-     "ci": 1.12,
-     "p": 0.0013,
-     "reactive": false,
-     "clear": true
-    },
-    {
-     "id": 6695,
-     "name": "Serpent's Fang",
-     "wr": 52.49,
-     "minute": 24,
-     "share": 17.96,
-     "games": 28690,
-     "expected": 57.1,
-     "vs": -4.6,
-     "se": 0.29,
-     "ci": 1.06,
-     "p": 0.0,
-     "reactive": true,
-     "clear": true
-    },
-    {
-     "id": 3033,
-     "name": "Mortal Reminder",
-     "wr": 52.44,
-     "minute": 26,
-     "share": 2.27,
-     "games": 3623,
-     "expected": 57.7,
-     "vs": -5.2,
-     "se": 0.83,
-     "ci": 2.1,
-     "p": 0.0,
-     "reactive": true,
-     "clear": true
-    }
-   ],
-   "patch": "16.23",
-   "date": "2026-12-01"
+  "errors": {
+   "items": "ValueError: too few finished items"
   }
  }
 }

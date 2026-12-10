@@ -21,6 +21,12 @@ const VIEWPORTS = [
   { name: "desktop", width: 1280, height: 900 },
 ];
 
+// Narrow phones, for the cases about fitting labels.
+const SMALL_PHONES = [
+  { name: "small phone", width: 360, height: 780 },
+  { name: "smallest phone", width: 320, height: 700 },
+];
+
 const failures = [];
 const fail = (where, what) => failures.push(`${where}: ${what}`);
 
@@ -62,13 +68,40 @@ async function checkPage(browser, vp, variant = {}) {
       .flatMap(el => ["data-tip", "title", "aria-label", "alt"].map(a => el.getAttribute(a) || ""))
       .join(" "),
     sideways: document.documentElement.scrollWidth > window.innerWidth + 1,
+    // Which cards stick out past the right edge, so a failure says where to look.
+    past: [
+      ...new Set(
+        [...document.querySelectorAll("main *")]
+          .filter(el => el.getBoundingClientRect().right > window.innerWidth + 1)
+          .map(el => {
+            const c = el.closest("[data-q], section[id], article");
+            return c?.dataset.q ? `[data-q=${c.dataset.q}]` : c?.id ? `#${c.id}` : el.tagName.toLowerCase();
+          }),
+      ),
+    ].slice(0, 3),
     fonts: [...document.fonts].filter(f => f.status === "loaded").map(f => f.family),
     verdict: document.getElementById("verdict")?.innerText.trim(),
+    // A site label on the "Why do sites disagree?" strip must stay inside its card and off its own dot.
+    strip: [...document.querySelectorAll(".strip .lane")].flatMap(lane => {
+      const a = lane.querySelector(".ch")?.getBoundingClientRect(),
+        dot = lane.querySelector(".pt3"),
+        q = lane.closest(".q")?.getBoundingClientRect(),
+        name = lane.querySelector(".ch")?.textContent;
+      if (!a || !dot || !q || !a.width) return [];
+      // The dot from layout, not its rect: its pop-in animation scales it from 0.
+      const l = lane.getBoundingClientRect().left + dot.offsetLeft,
+        d = { left: l, right: l + dot.offsetWidth };
+      const out = [];
+      if (a.left < q.left - 1 || a.right > q.right + 1) out.push(`site label leaves its card: ${name}`);
+      if (a.left < d.right - 1 && a.right > d.left + 1) out.push(`site label covers its dot: ${name}`);
+      return out;
+    }),
   }));
   for (const e of errors) fail(where, `console error: ${e}`);
   if (!r.verdict) fail(where, "hero verdict is empty");
   for (const s of SECTIONS) if (!r.text.includes(s)) fail(where, `section missing: ${s}`);
-  if (r.sideways) fail(where, "page scrolls sideways");
+  if (r.sideways) fail(where, `page scrolls sideways (${r.past.join(", ") || "?"})`);
+  for (const m of r.strip) fail(where, m);
   const bad = `${r.text} ${r.attrs}`.match(/\b(undefined|NaN|null)\b/);
   if (bad) fail(where, `drawn as a word: "${bad[0]}"`);
   for (const f of ["Chakra Petch", "Inter"]) if (!r.fonts.includes(f)) fail(where, `font not loaded: ${f}`);
@@ -118,6 +151,35 @@ function variants() {
     insights: ins,
     verdicts: [...data.verdicts.slice(0, -1), { ...verdict, measured }],
   };
+  // The 26.24 site readings of 2026-12-10: "Lolalytics Platinum+" sat at 54% of the strip and, with a fixed
+  // side cut-off, its label ran past a 390 px phone's edge (the page scrolled sideways).
+  const L = "https://lolalytics.com/lol/khazix/build/?lane=jungle&tier=";
+  const lola = (filter, tier, wr, avg, fair) => ({
+    site: "Lolalytics",
+    filter,
+    wr,
+    avg,
+    fair,
+    live: true,
+    url: L + tier,
+  });
+  const sites = {
+    ...ins.sites,
+    fairLow: 48.72,
+    fairHigh: 49.87,
+    rows: [
+      lola("Emerald+, ranked solo/duo, jungle", "emerald_plus", 50.8, 50.93, 49.87),
+      lola("Platinum+, ranked solo/duo, jungle", "platinum_plus", 50.18, 50.63, 49.55),
+      lola("All ranks, ranked solo/duo, jungle", "all", 48.72, 50.0, 48.72),
+      {
+        site: "op.gg",
+        filter: "Emerald+, ranked solo/duo, jungle",
+        wr: 50.24,
+        live: true,
+        url: "https://op.gg/lol/champions/khazix/build/jungle",
+      },
+    ],
+  };
   // The 26.23 preview with its one hit marked as numbers the image reads disagreed on.
   const unagreed = { ...pv, hits: pv.hits.map(h => ({ ...h, agreed: false })) };
   return [
@@ -140,6 +202,43 @@ function variants() {
         "over its timing",
         "about +",
       ],
+      // Two insight cards to a row and each as narrow as on a phone (iPad portrait is 768).
+      viewports: [
+        { name: "tablet", width: 768, height: 1024 },
+        { name: "wide tablet", width: 800, height: 1024 },
+      ],
+    },
+    {
+      name: "long site label",
+      data: { ...live, insights: { ...ins, sites } },
+      expect: ["Platinum+"],
+      viewports: SMALL_PHONES,
+    },
+    {
+      // A long label with no site word to drop, mid-strip: it has to stack on two lines, not cover its dot.
+      name: "long label mid-strip",
+      data: {
+        ...live,
+        insights: {
+          ...ins,
+          sites: {
+            ...sites,
+            rows: [
+              ...sites.rows,
+              {
+                site: "League of Graphs",
+                filter: "Platinum+, ranked and normal games, last 2 days",
+                wr: 50.0,
+                live: false,
+                read: "2026-12-10",
+                url: "https://www.leagueofgraphs.com/champions/stats/khazix/jungle",
+              },
+            ],
+          },
+        },
+      },
+      expect: ["League of Graphs"],
+      viewports: SMALL_PHONES,
     },
   ];
 }
@@ -175,7 +274,8 @@ try {
   const browser = await chromium.launch({ executablePath: CHROME, args: ["--no-sandbox"] });
   try {
     for (const vp of VIEWPORTS) await checkPage(browser, vp);
-    for (const v of variants()) for (const vp of VIEWPORTS) await checkPage(browser, vp, v);
+    for (const v of variants())
+      for (const vp of [...VIEWPORTS, ...(v.viewports || [])]) await checkPage(browser, vp, v);
     await checkLoadError(browser);
     checkOgCard();
   } finally {

@@ -322,12 +322,15 @@ const DEEP = {
     const rk = D.insights.ranks?.rows; // the rank card's averages show why Emerald+ sits above 50%
     const lo = Math.floor(Math.min(em.fair, ...rows.map(r => r.wr)) - 0.6),
       hi = Math.ceil(Math.max(...rows.map(r => r.wr)) + 0.6);
+    // The site word is its own span: fitStrips drops it when a label has no room on a narrow phone.
     const short = r =>
-      r.site === "Lolalytics" ? `Lolalytics ${r.filter.split(",")[0].replace("All ranks", "all")}` : r.site;
+      r.site === "Lolalytics"
+        ? `<span class="st">Lolalytics </span>${esc(r.filter.split(",")[0].replace("All ranks", "all"))}`
+        : esc(r.site);
     const lanes = rows
       .map(
         (r, j) =>
-          `<div class="lane"><i class="pt3" style="left:${pos(r.wr, lo, hi)}%"></i><a class="ch ${pos(r.wr, lo, hi) > 55 ? "lf" : "rt"}" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener" style="left:${pos(r.wr, lo, hi)}%;--d:${j * 0.08}s" title="${esc(r.filter)}${r.live ? "" : " · read by hand"}">${esc(short(r))}<b>${pc(r.wr)}</b></a></div>`,
+          `<div class="lane"><i class="pt3" style="left:${pos(r.wr, lo, hi)}%"></i><a class="ch ${pos(r.wr, lo, hi) > 55 ? "lf" : "rt"}" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener" style="left:${pos(r.wr, lo, hi)}%;--d:${j * 0.08}s" title="${esc(r.site)}: ${esc(r.filter)}${r.live ? "" : " · read by hand"}" aria-label="${esc(r.site)} ${esc(r.filter)}: ${pc(r.wr)}">${short(r)}<b>${pc(r.wr)}</b></a></div>`,
       )
       .join("");
     return {
@@ -492,6 +495,8 @@ function renderDeepCard(card, ins) {
     });
   mh.appendChild(tx);
   if (ins.early) card.querySelector(".sub").textContent += " · early read";
+  fitStrips(el);
+  document.fonts?.ready.then(() => fitStrips(el)); // the web font changes label widths once it loads
   const go = () => {
     el.querySelectorAll(".gauge").forEach(g => {
       g.classList.add("on");
@@ -514,6 +519,46 @@ function renderDeepCard(card, ins) {
     { threshold: 0.35 },
   );
   io.observe(card);
+}
+
+// A site label goes on the side of its dot that has room for it, measured on the real screen: a fixed
+// 55% cut-off let a long label run past a 390 px phone's edge, so the whole page scrolled sideways
+// (2026-12-10). Room runs to the card's edge less STRIP_EDGE (labels may use the card's padding). The
+// template's side stays whenever it fits, so wide screens look as before. When neither side fits, the
+// label gets smaller step by step: a Lolalytics label drops its site word (.tight), then the name and
+// the number stack on two lines in a taller lane (.stack); only if that still can't fit does it slide in
+// over its dot (--sh) rather than past the screen edge.
+const STRIP_EDGE = 6;
+function fitStrips(root) {
+  for (const lane of root.querySelectorAll(".strip .lane")) {
+    const a = lane.querySelector(".ch"),
+      box = lane.closest(".q");
+    if (!a || !box || !lane.offsetWidth) continue; // not laid out (hidden card): keep the template's side
+    // Layout px throughout: offsets ignore the label's translate, and dividing by s undoes any scale on
+    // an ancestor (an entrance animation) in the two rects.
+    const L = lane.getBoundingClientRect(),
+      B = box.getBoundingClientRect(),
+      s = L.width / lane.offsetWidth,
+      x = a.offsetLeft, // the dot
+      roomR = (B.right - L.left) / s - STRIP_EDGE - x,
+      roomL = x + (L.left - B.left) / s - STRIP_EDGE;
+    a.dataset.side ||= a.classList.contains("lf") ? "lf" : "rt";
+    const want = a.dataset.side === "rt",
+      need = () => a.offsetWidth + 11, // 10 px gap to the dot, 1 px for offsets rounding to whole pixels
+      fits = r => (r ? roomR : roomL) >= need();
+    const none = () => !fits(want) && !fits(!want);
+    a.classList.remove("tight", "stack");
+    lane.classList.remove("tall");
+    if (none() && a.querySelector(".st")) a.classList.add("tight");
+    if (none()) {
+      a.classList.add("stack");
+      lane.classList.add("tall");
+    }
+    const right = fits(want) ? want : fits(!want) ? !want : roomR >= roomL;
+    a.classList.toggle("rt", right);
+    a.classList.toggle("lf", !right);
+    a.style.setProperty("--sh", `${Math.max(0, Math.ceil(need() - (right ? roomR : roomL)))}px`);
+  }
 }
 
 // ---------- Climb in your rank (data/climb.json, built by scripts/climb_card.py) ----------
@@ -1731,6 +1776,7 @@ addEventListener("resize", () => {
     if (D) {
       renderChart(false);
       renderCareer();
+      fitStrips($("deepcard"));
       if (logCols !== (matchMedia("(max-width: 760px)").matches ? 1 : 2)) renderLog();
     }
   }, 150);
