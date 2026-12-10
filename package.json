@@ -5,6 +5,7 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "check": "sh scripts/check.sh",
+    "dev": "exec python3 -m http.server ${PORT:-8000} --bind 127.0.0.1",
     "smoke": "node tests/smoke.mjs"
   },
   "devDependencies": {

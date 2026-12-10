@@ -2157,7 +2157,7 @@ a.src2:hover {
   grid-column: 1 / -1;
 }
 .q {
-  container-type: inline-size;
+  container: q / inline-size;
 }
 .q .mm {
   grid-template-columns: 1fr;
@@ -2428,15 +2428,30 @@ a.src2:hover {
   animation: drop 0.6s cubic-bezier(0.2, 1.3, 0.4, 1) both;
   animation-delay: var(--d);
 }
+.strip .ch.tight .st {
+  display: none;
+}
+.strip .lane.tall {
+  height: 46px;
+}
+.strip .ch.stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.2;
+}
+.strip .ch.stack b {
+  margin-left: 0;
+}
 .strip .ch b {
   color: var(--ink);
   margin-left: 4px;
 }
 .strip .ch.rt {
-  transform: translate(10px, -50%);
+  transform: translate(calc(10px - var(--sh, 0px)), -50%);
 }
 .strip .ch.lf {
-  transform: translate(calc(-100% - 10px), -50%);
+  transform: translate(calc(-100% - 10px + var(--sh, 0px)), -50%);
 }
 .strip .pt3 {
   position: absolute;
@@ -3136,32 +3151,6 @@ a.src2:hover {
   .ln2 .g img {
     display: none;
   }
-  .cols2 {
-    gap: 3px;
-  }
-  .cl {
-    grid-template-rows: min(var(--up, 70px), 70px) 70px auto;
-  }
-  .cl .bar,
-  .cl .up,
-  .cl .dn {
-    width: 20px;
-  }
-  .cl img {
-    width: 24px;
-    height: 24px;
-  }
-  .cl .vv {
-    font-size: 11px;
-  }
-  .cl .rn {
-    font-size: 9px;
-  }
-  .grp,
-  .grp.two {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
   .deep .head {
     flex-wrap: wrap;
   }
@@ -3203,5 +3192,37 @@ a.src2:hover {
   }
   .head {
     padding: 12px 16px 8px;
+  }
+}
+/* Insight cards' phone layouts follow the card's own width, not the screen's: in the two-column grid at
+   761-830 px a card is as narrow as on a phone, and the rank card's wide bars and the item card's
+   side-by-side face groups pushed the page sideways (2026-12-10). So the compact bars show in any card of
+   400 px or less (phones in portrait, two-column tablets up to ~945 px) and the full ones in wider cards
+   (phones in landscape too). gap 14px matches `.q .grp`, which won inside the old media query. */
+@container q (max-width: 400px) {
+  .grp.two {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .cols2 {
+    gap: 3px;
+  }
+  .cl {
+    grid-template-rows: min(var(--up, 70px), 70px) 70px auto;
+  }
+  .cl .bar,
+  .cl .up,
+  .cl .dn {
+    width: 20px;
+  }
+  .cl img {
+    width: 24px;
+    height: 24px;
+  }
+  .cl .vv {
+    font-size: 11px;
+  }
+  .cl .rn {
+    font-size: 9px;
   }
 }
